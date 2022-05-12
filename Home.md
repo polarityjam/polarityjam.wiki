@@ -1,1 +1,1 @@
-Welcome to the vascu-ec-app wiki!
+Welcome to the polarityjam wiki!
