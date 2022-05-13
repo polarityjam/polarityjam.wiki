@@ -1,5 +1,5 @@
 [[Home]] *|* [[Getting started|Getting_started]] *|*
 [[Usage|Usage]] *|*
 [[Contribute|Contribute]] *|*
-[[Method|Method]] *|*
+[[Methods|Methods]] *|*
 [[Maintain|Maintain]]
