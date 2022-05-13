@@ -1,4 +1,5 @@
 [[Home]] *|* [[Getting started|Getting_started]] *|*
-[[Guidelines|Guidelines]] *|*
-[[Datasets|Datasets]] *|*
-[[Literature|Literature]]
+[[Usage|Usage]] *|*
+[[Contribute|Contribute]] *|*
+[[Method|Method]]
+[[Maintain|Maintain]]
