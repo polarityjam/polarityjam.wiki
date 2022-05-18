@@ -30,7 +30,5 @@ Often, an analysis performed is barely reproducible due to missing information a
 
 <a name="app" />
 # Polarityjam Browser app
-Once the feature extraction process is finished, the information can be statistically analysed to discover structural patterns. Easiest way to achieve this is to use the service hosted at [polarityjam.com](https://polarityjam.com) by simply uploading the csv from the feature extraction process. Alternatively, the app can also be executed locally. 
 
-# how it works
-# visualization tabs
+Once the feature extraction process is finished, the information can be statistically analysed to discover structural patterns. Easiest way to achieve this is to use the service hosted at [polarityjam.com](https://polarityjam.com) by simply uploading the csv from the feature extraction process. Alternatively, the app can also be executed locally. 
