@@ -1,7 +1,11 @@
 [**Home**](Home)
 
 [1. Polarityjam suite](Getting_started)
- - [tba](tba)
+ - [What is the Polarityjam suite?](Getting_started#whatis)
+
+ - [Polarityjam Feature Extraction Pipeline](Getting_started#pipeline)
+
+ - [Polarityjam App](Getting_started#app)
 
 [2. Usage](usage)
 
