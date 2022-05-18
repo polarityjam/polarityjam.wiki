@@ -12,7 +12,7 @@
 
 ***
 
-<a name="whatis" />
+<a name="whatis"></a>
 # What is the Polarityjam suite?
 
 The Polarityjam suite is a software package that lets you study endothelial cell behavior and more. 
