@@ -21,7 +21,7 @@
 
 ## 1.1. Installation
 <a id=fep_inst></a>
-### 1.1.1. Automatic installation with (album)[https://album.solutions]
+### 1.1.1. Automatic installation with [album](https://album.solutions)
 This paragraph will be updated shortly.
 
 ### 1.1.2. Manual installation
@@ -36,10 +36,17 @@ Note: It is strongly recommended to have a working [conda](https://anaconda.com)
 
 
 ## 1.2. Execution
-### 1.2.1 Execution within (album)[https://album.solutions]
+### 1.2.1 Execution within [album](https://album.solutions)
 This paragraph will be updated shortly.
 
 ### 1.2.2 Manual execution
 There are 3 options to start a feature extraction process `run`, `run_stack`, and `run_key` which are summarized in the table below.
+
+|mode  |arguments | description|
+|-------------|-----------|-----------|
+|run|  | Should be used when a single image needs to be processed. |
+|run_stack |  |Should be used when a set of images in a folder needs to be processed|
+|run_key |  |Should be used when the images that needs to be processed have a complex folder structure with many subfolders that need to be excluded from the analysis|
+
 
 
