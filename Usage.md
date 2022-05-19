@@ -12,7 +12,8 @@
 2. [Web app](#app) <br />
 2.1. [Installation](#app_inst)<br />
 2.2. [circular statstics](#app_circular)<br />
-2.3. [correlation analysis](#app_correlation)<br />
+2.3. [linear statistics](#app_linear)<br />
+2.4. [correlation analysis](#app_correlation)<br />
 
 
 ***
