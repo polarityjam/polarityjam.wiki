@@ -5,7 +5,7 @@
 # Contents
 1. [Feature Extraction Pipeline](#fep) <br />
 1.1. [Installation](#fep_inst) <br />
-1.2. [Commandline](#fep_cmd) <br />
+1.2. [Execution](#fep_exec) <br />
 1.3. [Parameter file](#fep_param) <br />
 
 2. [Web app](#app) <br />
@@ -17,12 +17,14 @@
 ***
 
 # 1. Feature Extraction Pipeline
+<a id=fep></a>
 
 ## 1.1. Installation
-### 1.1.1. Automatic installation
+<a id=fep_inst></a>
+### 1.1.1. Automatic installation with (album)[https://album.solutions]
 This paragraph will be updated shortly.
 
-# 1.1.2. Manual installation
+### 1.1.2. Manual installation
 Execute the following steps to manually install the polarityjam feature extraction pipeline:
 ```
     git clone https://github.com/wgiese/polarityjam # via git or download via browser
@@ -31,3 +33,13 @@ Execute the following steps to manually install the polarityjam feature extracti
 ```
     
 Note: It is strongly recommended to have a working [conda](https://anaconda.com) installation and to operate in an activated environment! 
+
+
+## 1.2. Execution
+### 1.2.1 Execution within (album)[https://album.solutions]
+This paragraph will be updated shortly.
+
+### 1.2.2 Manual execution
+There are 3 options to start a feature extraction process `run`, `run_stack`, and `run_key` which are summarized in the table below.
+
+
