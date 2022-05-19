@@ -90,6 +90,10 @@ The following table lists all options that are available for executing the pipel
 |use_given_mask| true, false| |
 |use_gpu|true, false|Indicates whether to use the GPU for faster segmentation|
 
+
+An example parameter file can be found [here](https://github.com/wgiese/polarityjam/blob/main/polarityjam/polarityjam/test/resources/parameters_golgi_nuclei.yml).
+
+
 ### key file
 
 
