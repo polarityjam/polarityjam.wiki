@@ -6,8 +6,8 @@
  - [Polarityjam App](Getting_started#app) <br />
 
 [2. Usage](usage) <br />
- - [Feature Extraction Pipeline](#fep) <br />
- - [Web app](#app) <br />
+ - [Feature Extraction Pipeline](usage#fep) <br />
+ - [Web app](usage#app) <br />
 
 [3. Contribute](contribute) <br />
 
