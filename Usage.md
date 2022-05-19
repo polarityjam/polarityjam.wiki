@@ -40,13 +40,16 @@ Note: It is strongly recommended to have a working [conda](https://anaconda.com)
 This paragraph will be updated shortly.
 
 ### 1.2.2 Manual execution
+To start the extraction feature extraction process make sure you followed the [manual installation](#fep_inst) procedure.
+Then run `polarityjam` on the comandline to look at the available run modes.
 There are 3 options to start a feature extraction process `run`, `run_stack`, and `run_key` which are summarized in the table below.
 
 |mode  |arguments | description|
 |-------------|-----------|-----------|
-|run|  | Should be used when a single image needs to be processed. |
-|run_stack |  |Should be used when a set of images in a folder needs to be processed|
-|run_key |  |Should be used when the images that needs to be processed have a complex folder structure with many subfolders that need to be excluded from the analysis|
+|run| paramfile.yml input.tif outputpath | Should be used when a single image needs to be processed. |
+|run_stack | paramfile.yml inputpath outputpath  |Should be used when a set of images in a folder needs to be processed|
+|run_key | paramfile.yml inputpath inputkey.csv outputpath |Should be used when the images that needs to be processed have a complex folder structure with many subfolders that need to be excluded from the analysis|
+
 
 
 
