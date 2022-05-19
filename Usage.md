@@ -7,6 +7,7 @@
 1.1. [Installation](#fep_inst) <br />
 1.2. [Execution](#fep_exec) <br />
 1.3. [Arguments](#fep_arg) <br />
+1.4. [Output](#fep_out) <br />
 
 2. [Web app](#app) <br />
 2.1. [Installation](#app_inst)<br />
@@ -54,6 +55,46 @@ There are 3 options to start a feature extraction process `run`, `run_stack`, an
 
 <a id=fep_arg></a>
 ## 1.3 Arguments
+
+### Parameter file
+Most important argument to provide for all modes is the `parmeter.yml` file. In this file in the yml format all options can be specified how the feature extraction pipeline shout treat the data and what extraction steps to perform.
+The following table lists all options that are available for executing the pipeline:
+
+|parameter  |options | description|
+|-------------|-----------|-----------|
+|channel_expression_marker| -1,0,1,2| Specifies which channel in the input image(s) holds information about the expression marker. -1 to indicate there is no channel|
+|channel_focal_adhesions| -1,0,1,2| Specifies which channel in the input image(s) holds information about the focal adhesions. -1 to indicate there is no channel|
+|channel_golgi| -1,0,1,2| Specifies which channel in the input image(s) holds information about the golgi apparatus. -1 to indicate there is no channel|
+|channel_junction|  -1,0,1,2| Specifies which channel in the input image(s) holds information about the junction signals. -1 to indicate there is no channel|
+|channel_nucleus|  -1,0,1,2| Specifies which channel in the input image(s) holds information about the nucleus. -1 to indicate there is no channel|
+|clear_border| true|  |
+|dpi| 300| Resolution of the plots. Specifies the dots per inch|
+|estimated_cell_diameter| 100| The estimated cell diameter of the cells in your input image(s)|
+|feature_of_interest| area| Name of the feature for which a neighborhood statistics should be calculated. Any feature can be used here. Look at [the output section](#fep_out) to see all available options |
+|graphics_output_format|png, pdf| The output format of the plot figures|
+|graphics_width| 7| The width of the output plot figures |
+|manually_annotated_mask| | |
+|mask_focal_adhesion| -1 | |
+|mask_junction| -1 |  |
+|membrane_thickness| 5| Expected membrane thickness. |
+|min_cell_size| 50| |
+|min_golgi_size| 10|The minimal diameter of the golgi apparatus size. Threshold for the segmentation|
+|min_nucleus_size| 10| The minimal diameter of the nucleus size. Threshold for the segmentation |
+|outline_width| 2| |
+|plot_alignment| true, false| Indicates whether to plot the alignment|
+|plot_marker| true, false| Indicates whether to plot the marker|
+|plot_polarity| true, false| Indicates whether to plot the polarity information|
+|plot_ratio_method| true, false|Indicates whether to plot the ratio|
+|plot_cyclic_orientation| true, false|Indicates whether to plot the cyclic orientation|
+|show_polarity_angles| true, false|Indicates whether to plot the polarity angles|
+|use_given_mask| true, false| |
+|use_gpu|true, false|Indicates whether to use the GPU for faster segmentation|
+
+### key file
+
+
+<a id=fep_out></a>
+## 1.4 Output
 
 
 
