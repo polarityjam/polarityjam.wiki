@@ -46,7 +46,9 @@ There are 3 options to start a feature extraction process `run`, `run_stack`, an
 
 |mode  |arguments | description|
 |-------------|-----------|-----------|
-|run| paramfile.yml input.tif outputpath | Should be used when a single image needs to be processed. |
+|run| paramfile.yml 
+input.tif 
+outputpath | Should be used when a single image needs to be processed. |
 |run_stack | paramfile.yml inputpath outputpath  |Should be used when a set of images in a folder needs to be processed|
 |run_key | paramfile.yml inputpath inputkey.csv outputpath |Should be used when the images that needs to be processed have a complex folder structure with many subfolders that need to be excluded from the analysis|
 
