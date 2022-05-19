@@ -6,12 +6,12 @@
 1. [Feature Extraction Pipeline](#fep) <br />
 1.1. [Installation](#fep_inst) <br />
 1.2. [Execution](#fep_exec) <br />
-1.3. [Parameter file](#fep_param) <br />
+1.3. [Arguments](#fep_arg) <br />
 
 2. [Web app](#app) <br />
-2.1. [Installation](#app_inst)
-2.2. [circular statstics](#app_circular)
-2.3. [correlation analysis](#app_correlation)
+2.1. [Installation](#app_inst)<br />
+2.2. [circular statstics](#app_circular)<br />
+2.3. [correlation analysis](#app_correlation)<br />
 
 
 ***
@@ -35,6 +35,7 @@ Execute the following steps to manually install the polarityjam feature extracti
 Note: It is strongly recommended to have a working [conda](https://anaconda.com) installation and to operate in an activated environment! 
 
 
+<a id=fep_exec></a>
 ## 1.2. Execution
 ### 1.2.1 Execution within [album](https://album.solutions)
 This paragraph will be updated shortly.
@@ -46,11 +47,14 @@ There are 3 options to start a feature extraction process `run`, `run_stack`, an
 
 |mode  |arguments | description|
 |-------------|-----------|-----------|
-|run| paramfile.yml 
-input.tif 
-outputpath | Should be used when a single image needs to be processed. |
-|run_stack | paramfile.yml inputpath outputpath  |Should be used when a set of images in a folder needs to be processed|
-|run_key | paramfile.yml inputpath inputkey.csv outputpath |Should be used when the images that needs to be processed have a complex folder structure with many subfolders that need to be excluded from the analysis|
+|run| paramfile.yml\ input.tif\ outputpath | Should be used when a single image needs to be processed. |
+|run_stack | paramfile.yml\ inputpath\ outputpath  |Should be used when a set of images in a folder needs to be processed|
+|run_key | paramfile.yml\ inputpath\ inputkey.csv\ outputpath |Should be used when the images that needs to be processed have a complex folder structure with many subfolders that need to be excluded from the analysis|
+
+
+<a id=fep_arg></a>
+## 1.3 Arguments
+
 
 
 
