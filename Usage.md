@@ -96,7 +96,8 @@ An example parameter file can be found [here](https://github.com/wgiese/polarity
 
 
 ### key file
-
+Often, analysts are challenged not only with the problem of actually analyzing, but also how and where to store the data.
+Iterative acquisition of images as well as various experimental settings sometimes require complex folder structures and naming schema to organize data. Hence,  
 
 <a id=fep_out></a>
 ## 1.4 Output
