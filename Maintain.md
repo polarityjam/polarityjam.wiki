@@ -19,6 +19,6 @@ Note: You have to have access to a) the MDC git service and b) the polarityjam r
 3. push to the new remote
 `git push mdc_deployment <branch>`
 
-where <branch> is the branch you want to push to the remote. Usually `main`.
+where `<branch>` is the branch you want to push to the remote. Usually `main`.
 
 Note: You need the credentials of the https://git.mdc-berlin.de service and have access to the repository. Do not use your github credentials!
