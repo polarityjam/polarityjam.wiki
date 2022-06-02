@@ -97,13 +97,16 @@ An example parameter file can be found [here](https://github.com/wgiese/polarity
 
 ### key file
 Often, analysts are challenged not only with the problem of actually performing the analysis, but also how and where to store the data.
-Iterative acquisition of images as well as various experimental settings sometimes require complex folder structures and naming schema to organize data. Frequently, researchers phase the problem of data being distributed over several physical devices, leaving them with the problem of how to execute a certain tool on a dedicated subset of images. Not often a high amount of time is necessary before the analysis is finally performed. Moreover, performing analysis steps on several experimental conditions often requires repeating the whole pipeline several times to not mix             . To tackle this problem, polarityjam offers the execution option `run_key` that accepts a csv file describing the organizational data structures and conditions.  
+Iterative acquisition of images as well as various experimental settings sometimes require complex folder structures and naming schema to organize data. Frequently, researchers phase the problem of data being distributed over several physical devices, leaving them with the problem of how to execute a certain tool on a dedicated subset of images. Not often a high amount of time is necessary before the analysis is finally performed. Moreover, performing analysis steps on several experimental conditions often requires repeating the whole pipeline several times to get the desired output. To tackle this problem, polarityjam offers the execution option `run_key` that accepts a csv file describing the storage structures and conditions. To still be able to migrate the data without altering the csv, paths are relative to a given root folder (e.g. `inputpath`). The structure of the csv is given as follows:
 
 
 |folder_name  |short_name |
 |-------------|-----------|
 |/set_1/ | cond_1 |
 |/set_2/ | cond_2 |
+
+
+Folder structure will also be created in the provided output path. Specify a short_name different to the folder_name to rename each folder. (e.g. folder set_1 will be named cond_1 in the output path)
 
 
 <a id=fep_out></a>
