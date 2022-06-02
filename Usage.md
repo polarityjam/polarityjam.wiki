@@ -95,7 +95,7 @@ The following table lists all options that are available for executing the pipel
 An example parameter file can be found [here](https://github.com/wgiese/polarityjam/blob/main/polarityjam/polarityjam/test/resources/parameters_golgi_nuclei.yml).
 
 
-### key file
+### Key file
 Often, analysts are challenged not only with the problem of actually performing the analysis, but also how and where to store the data.
 Iterative acquisition of images as well as various experimental settings sometimes require complex folder structures and naming schema to organize data. Frequently, researchers phase the problem of data being distributed over several physical devices, leaving them with the problem of how to execute a certain tool on a dedicated subset of images. Not often a high amount of time is necessary before the analysis is finally performed. Moreover, performing analysis steps on several experimental conditions often requires repeating the whole pipeline several times to get the desired output. To tackle this problem, polarityjam offers the execution option `run_key` that accepts a csv file describing the storage structures and conditions. To still be able to migrate the data without altering the csv, paths are relative to a given root folder (e.g. `inputpath`). The structure of the csv is given as follows:
 
@@ -111,6 +111,16 @@ Folder structure will also be created in the provided output path. Specify a sho
 
 <a id=fep_out></a>
 ## 1.4 Output
+The feature extraction process provides various outputs, depended on the parameter file given. In general, generated output can be differentiated in the two categories a) features, and b) visualization. In the following all possible outputs will be explained based on the [example data](https://github.com/wgiese/polarityjam/raw/main/polarityjam/polarityjam/test/resources/data.zip) given in the polarityjam repository. 
+
+### Features
+
+
+
+### Visualizations
+
+
+
 
 
 
