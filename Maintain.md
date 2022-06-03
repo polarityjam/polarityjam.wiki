@@ -22,3 +22,16 @@ Note: You have to have access to a) the MDC git service and b) the polarityjam r
 where `<branch>` is the branch you want to push to the remote. Usually `main`.
 
 Note: You need the credentials of the https://git.mdc-berlin.de service and have access to the repository. Do not use your github credentials!
+
+### Integrated Development Environment
+
+If you want to develop features for the feature extraction pipeline i recommend you to use an IDE for that.
+The following steps might help you:
+- Install PyCharm (best IDE i have seen)
+- Clone polarityjam repository
+- open new project in PyCharm and open the folder "polarityjam" INSIDE the git repository as project
+- add a conda environment as the project interpreter (file -> settings -> Project -> Project Interpreter)
+- add a configuration (top right corner) to run things within the IDE
+
+Happy developing!
+
