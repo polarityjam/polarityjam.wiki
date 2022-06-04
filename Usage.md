@@ -68,17 +68,17 @@ The following table lists all options that are available for executing the pipel
 |channel_golgi| -1,0,1,2| Specifies which channel in the input image(s) holds information about the golgi apparatus. -1 to indicate there is no channel|
 |channel_junction|  -1,0,1,2| Specifies which channel in the input image(s) holds information about the junction signals. -1 to indicate there is no channel|
 |channel_nucleus|  -1,0,1,2| Specifies which channel in the input image(s) holds information about the nucleus. -1 to indicate there is no channel|
-|clear_border| true|  |
+|clear_border| true, false| If true, removes any segmentation that is not complete because the cell protrude beyond the edge of the image|
 |dpi| 300| Resolution of the plots. Specifies the dots per inch|
 |estimated_cell_diameter| 100| The estimated cell diameter of the cells in your input image(s)|
 |feature_of_interest| area| Name of the feature for which a neighborhood statistics should be calculated. Any feature can be used here. Look at [the output section](#fep_out) to see all available options |
 |graphics_output_format|png, pdf| The output format of the plot figures|
 |graphics_width| 7| The width of the output plot figures |
-|manually_annotated_mask| | |
+|manually_annotated_mask| string | Polarityjam looks for an available segmentation in the inputpath. This parameter specifies the suffix for manually annotated masks. Usually "_seg.npy" (cellpose default). Leave empty to use default.|
 |mask_focal_adhesion| -1 | |
 |mask_junction| -1 |  |
 |membrane_thickness| 5| Expected membrane thickness. |
-|min_cell_size| 50| |
+|min_cell_size| 50| Minimal expected cell size in pixel. Threshold for the segmentation|
 |min_golgi_size| 10|The minimal diameter of the golgi apparatus size. Threshold for the segmentation|
 |min_nucleus_size| 10| The minimal diameter of the nucleus size. Threshold for the segmentation |
 |outline_width| 2| |
@@ -88,11 +88,12 @@ The following table lists all options that are available for executing the pipel
 |plot_ratio_method| true, false|Indicates whether to plot the ratio|
 |plot_cyclic_orientation| true, false|Indicates whether to plot the cyclic orientation|
 |show_polarity_angles| true, false|Indicates whether to plot the polarity angles|
-|use_given_mask| true, false| |
-|use_gpu|true, false|Indicates whether to use the GPU for faster segmentation|
+|store_segmentation| true, false| If true, stores the cellpose segmentation masks in the inputpath (CAUTION: not in the output path!)|
+|use_given_mask| true, false| Indicated whether to use the masks in the inputpath (if any) or not. Default is true|
+|use_gpu|true, false| Indicates whether to use the GPU for faster segmentation. Default is false|
 
 
-An example parameter file can be found [here](https://github.com/wgiese/polarityjam/blob/main/polarityjam/polarityjam/test/resources/parameters_golgi_nuclei.yml).
+An example parameter file can be found [here](https://github.com/wgiese/polarityjam/blob/main/polarityjam/polarityjam/utils/base/parameters.yml).
 
 
 ### Key file
@@ -102,11 +103,13 @@ Iterative acquisition of images as well as various experimental settings sometim
 
 |folder_name  |short_name |
 |-------------|-----------|
-|/set_1/ | cond_1 |
-|/set_2/ | cond_2 |
+|set_1 | cond_1 |
+|set_2 | cond_2 |
 
 
 Folder structure will also be created in the provided output path. Specify a short_name different to the folder_name to rename each folder. (e.g. folder set_1 will be named cond_1 in the output path)
+
+*CAUTION: Using OS specific paths here might hurt reproducibility! (e.g. windows paths are different than unix paths!)*
 
 
 <a id=fep_out></a>
