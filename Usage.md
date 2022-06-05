@@ -118,64 +118,64 @@ The feature extraction process provides various outputs, depended on the paramet
 Beside the features and visualization, Polarityjam always provides a log file right under your outputpath. The file is always named `run_Y|M|D_H-M-S.log` (e.g. run_20220605_16-25-21.log). In this file you find all output the feature extraction process omits to the commandline. Additionally, in the same folder you find a yml file containing all parameters used for the analysis (also, those you did not specify directly). Suffix of the filename is `_param.yml`. This allows you to fully reproduce your analysis at a later time-point.
  In the following all outputs will be explained based on the [example data](https://github.com/wgiese/polarityjam/raw/main/polarityjam/polarityjam/test/resources/data.zip) given in the polarityjam repository. 
 
-### Features & Logs
+### Features
 
-The following table gives an overview of all available features with an explanation(depending on your image an parameter configuration the number of features you get might vary).
+The following table gives an overview of all available features with an explanation and an example output (depending on your image an parameter configuration the number of features you get might vary).
 
-| feature | Explanation |
-|---------|-------------|
-|filename | The filename where the cell was found. |
-| label | The cellpose segmentation label of the particular cell. |
-| X_cell | The X coordinate of the center of the cell. |
-| Y_cell | The Y coordinate of the center of the cell. |
-| shape_orientation | Long axis of ellipsoid fit of the cell. |
-| flow_shape_alignment |  |
-| major_axis_length | Length of the major axis of the cell. |
-| minor_axis_length | Length of the minor axis of the cell. |
-| eccentricity | Value for the elongation of the cell. Between 0 and 1, where 0 correspond to a perfect cicular cell and 1 for a strongly elongated cell. |
-| major_to_minor_ratio | Ratio between the major and the minor axis of the cell. |
-| area | The area of the cell. |
-| perimeter | The primeter of the cell.|
-| n_neighbors | The absolut number of neighbors of the cell. |
-| X_nuc | X position of the cell nucleus. |
-| Y_nuc | Y position of the cell nucleus. |
-| shape_orientation_nuc | Long axis of ellipsoid fit of the nucleus. |
-| flow_shape_alignment_nuc | |
-| major_axis_length_nuc | The length of the major axis of the nucleus. |
-| minor_axis_length_nuc | The length of the minor axis of the nucleus. |
-| eccentricity_nuc | Value for the elongation of the nucleus. Between 0 and 1, where 0 correspond to a perfect cicular nucleus and 1 for a strongly elongated nucleus. |
-| major_to_minor_ratio_nuc | Ratio between the major and the minor axis of the nucleus. |
-| mean_expression | Mean expression of the channel with the marker. |
-| sum_expression | The absolut sum of the expression of the marker. |
-| X_weighted |  |
-| Y_weighted | |
-| maker_vec_norm | |
-| marker_polarity_rad |  Intrinsic asymmetry of the cell.|
-| marker_polarity_deg | Intrinsic asymmetry of the cell. |
-| mean_expression_mem | Mean membrane expression. |
-| sum_expression_mem | The absolut sum of the membrane expression. |
-| mean_expression_nuc | The mean expression of the nucleus. |
-| sum_expression_nuc | The absolut sum of the nucleus expression. |
-| mean_expression_cyt | The mean expression of the cell cytosol. |
-| sum_expression_cyt | The absolut sum of the cell cytosol expression. |
-| X_golgi | The X coordinate of the center of the golgi aparatus. |
-| Y_golgi | The Y coordinate of the center of the golgi aparatus. |
-| distance	| |
-| vec_X	 | |
-| vec_Y	 | |
-| angle_rad	 | |
-| flow_alignment | |
-| angle_deg | |
-| morans_i | Image correlation analysis. |
-| morans_p_norm | P-norm of the correlation analysis. |
-| mean_dif_1st_neighbors | Mean difference to all first neighbors. |
-| median_dif_1st_neighbors | Median difference to all first neighbors. |
-| stddev_dif_1st_neighbors | Standard derivation of the difference to all first neighbors.|
-| range_dif_1st_neighbors | Maximal range of difference to all first neighbors. |
-| mean_dif_2nd_neighbors | Mean difference to all second neighbors. |
-| median_dif_2nd_neighbors | Median difference to all second neighbors.|
-| stddev_dif_2nd_neighbors | Standard derivation of the difference to all second neighbors.|
-| range_dif_2nd_neighbors  | Maximal range of difference to all second neighbors. |
+| feature | Explanation | Example Value |
+|---------|-------------|---------------|
+|filename | The filename where the cell was found. | filename |
+| label | The cellpose segmentation label of the particular cell. | 17|
+| X_cell | The X coordinate of the center of the cell. | 68.4776531492666 |
+| Y_cell | The Y coordinate of the center of the cell. | 804.993960310613 |
+| shape_orientation | Long axis of ellipsoid fit of the cell. | 2.52514282921127 |
+| flow_shape_alignment |  | 0.815936100237911 |
+| major_axis_length | Length of the major axis of the cell. | 114.164719629165 |
+| minor_axis_length | Length of the minor axis of the cell. | 69.7897491115534 |
+| eccentricity | Value for the elongation of the cell. Between 0 and 1, where 0 correspond to a perfect cicular cell and 1 for a strongly elongated cell. | 0.791393165841499 |
+| major_to_minor_ratio | Ratio between the major and the minor axis of the cell. | 1.63583794300051 |
+| area | The area of the cell. | 801 |
+| perimeter | The primeter of the cell.| 108.325901807805 |
+| n_neighbors | The absolut number of neighbors of the cell. | 3 |
+| X_nuc | X position of the cell nucleus. | 60.2833957553059 |
+| Y_nuc | Y position of the cell nucleus. | 800.593008739076 |
+| shape_orientation_nuc | Long axis of ellipsoid fit of the nucleus. | 2.69334479735063 |
+| flow_shape_alignment_nuc | | 0.433387154472537 |
+| major_axis_length_nuc | The length of the major axis of the nucleus. | 40.7584929736319 |
+| minor_axis_length_nuc | The length of the minor axis of the nucleus. | 25.0607946411557 |
+| eccentricity_nuc | Value for the elongation of the nucleus. Between 0 and 1, where 0 correspond to a perfect cicular nucleus and 1 for a strongly elongated nucleus. | 0.788635749971143 |
+| major_to_minor_ratio_nuc | Ratio between the major and the minor axis of the nucleus. | 1.62638469997663 |
+| mean_expression | Mean expression of the channel with the marker. | |
+| sum_expression | The absolut sum of the expression of the marker. | |
+| X_weighted |  | 167.852732954561 |
+| Y_weighted | | 847.783047168862 |
+| maker_vec_norm | | 12.0655420860592 |
+| marker_polarity_rad |  Intrinsic asymmetry of the cell.| 4.36397241461192 |
+| marker_polarity_deg | Intrinsic asymmetry of the cell. | 250.037201268778 |
+| mean_expression_mem | Mean membrane expression. | 12.7499251272836 |
+| sum_expression_mem | The absolut sum of the membrane expression. | 85144 |
+| mean_expression_nuc | The mean expression of the nucleus. | 6.21013289036545 |
+| sum_expression_nuc | The absolut sum of the nucleus expression. | 22431 |
+| mean_expression_cyt | The mean expression of the cell cytosol. | 8.70475518128183 |
+| sum_expression_cyt | The absolut sum of the cell cytosol expression. | 345248 |
+| X_golgi | The X coordinate of the center of the golgi aparatus. | 80.6190476190476 |
+| Y_golgi | The Y coordinate of the center of the golgi aparatus. | 803.315476190476 |
+| distance	| Distance from golgi aparatus to nucleus | 20.5170798542881 |
+| vec_X	 | | -20.3356518637417 |
+| vec_Y	 | | -2.72246745140001 |
+| angle_rad	 | | 4.84547422880168 |
+| flow_alignment | | -0.991157221600984 |
+| angle_deg | | 277.625223049743 |
+| morans_i | Image correlation analysis. A value close to -1 means the featore of interest is anti correlated, 1 means it is highly correleated | -0.006620607690717 |
+| morans_p_norm | P-norm of the correlation analysis. | 0.477850188756433 |
+| mean_dif_1st_neighbors | Mean difference of the feature of interest to all first neighbors. | 38.6666666666667 |
+| median_dif_1st_neighbors | Median difference of the feature of interest to all first neighbors. | 40 |
+| stddev_dif_1st_neighbors | Standard derivation of the difference of the feature of interest to all first neighbors.| 17.9876500843094 |
+| range_dif_1st_neighbors | Maximal range of difference of the feature of interest to all first neighbors. | 44 |
+| mean_dif_2nd_neighbors | Mean difference of the feature of interest to all second neighbors. | 263.25 |
+| median_dif_2nd_neighbors | Median difference of the feature of interest to all second neighbors.| 206.5 |
+| stddev_dif_2nd_neighbors | Standard derivation of the difference of the feature of interest to all second neighbors.| 275.655922301698 |
+| range_dif_2nd_neighbors  | Maximal range of difference of the feature of interest to all second neighbors. | 670 |
 
 
 ### Visualizations & Plots
