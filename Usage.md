@@ -122,7 +122,7 @@ Beside the features and visualization, Polarityjam always provides a log file ri
 
 The following table gives an overview of all available features with an explanation and an example output (depending on your image an parameter configuration the number of features you get might vary).
 
-| feature | Explanation | Example Value |
+| Feature | Explanation | Example Value |
 |---------|-------------|---------------|
 |filename | The filename where the cell was found. | filename |
 | label | The cellpose segmentation label of the particular cell. | 17|
@@ -180,10 +180,42 @@ The following table gives an overview of all available features with an explanat
 
 ### Visualizations & Plots
 
+Polarityjam optionally plots some of the features mentioned above for all cells. All plots are optionally. If the plots are not needed we recommend to disable plotting in the paramters file to speed up calculation time. The following visualizations can be generated:
+- cellpose segmentation
+- cell elongation
+- organelle polarity
+- ratio method
+- marker expression
+- marker polarity
+
+#### Cellpose Segmentation
+
+![myfile-cellpose-seg](https://user-images.githubusercontent.com/18146565/172060455-3d0e24ce-a069-4428-bd66-de938eddb91f.png)
+
+#### Elongation
+
+![myfile_eccentricity](https://user-images.githubusercontent.com/18146565/172060434-6ee57879-f567-41d8-9490-d7a8c257002d.png)
+
+#### organelle polarity
+
+![myfile_nuclei_golgi_vector](https://user-images.githubusercontent.com/18146565/172060494-be07aa05-0ce7-4cd1-839d-ffbbddb2a67d.png)
+
+#### ratio method
+ 
+![myfile_ratio_method](https://user-images.githubusercontent.com/18146565/172060523-c139938e-a7d7-44bd-b49e-f27059bfda30.png)
 
 
+#### cell shape and nuclei shape orientation
+
+![myfile_shape_orientation](https://user-images.githubusercontent.com/18146565/172060568-535dac0b-1e7f-46fb-993b-3dabcb5a6469.png)
 
 
+#### Marker expression
 
+![MAX_Flow_IF2_Vecad_Dapi_40X_I2 1 tif_marker_expression](https://user-images.githubusercontent.com/18146565/172060619-fb9492fd-7beb-41d2-acf5-d2b2f4865a9b.png)
+
+#### Marker polarity
+
+![MAX_Flow_IF2_Vecad_Dapi_40X_I2 1 tif_marker_polarity](https://user-images.githubusercontent.com/18146565/172060644-250b3c65-390f-45c3-88d0-ab140a43b82b.png)
 
 
