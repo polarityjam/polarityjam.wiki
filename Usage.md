@@ -120,8 +120,19 @@ Beside the features and visualization, Polarityjam always provides a log file ri
 
 ### Features
 
-The following table gives an overview of all available features with an explanation and an example output (depending on your image an parameter configuration the number of features you get might vary).
+The following table gives an overview of all available features with an explanation and an example output (depending on your image an parameter configuration the number of features you get might vary). The features can be structured in several categories:
 
+| Feature | Configuration | Explanation | 
+|---------|---------------|------|
+| single cell features | always | The general features extracted from the image. |
+| nucleus features* | nucleus channel given | All features belonging to the nucleus of the cell. |
+| golgi aparatus features* | golgi channel given | All features belonging to the golgi aparatus. |
+| marker features* <br />   - marker membrane features* <br />   - marker nucleus features* <br />   - marker cytosol features*| expression marker channel given | All features belonging to the expression marker.  If a nucleus channel is given, marker nucleus features and marker cytosol features are automatically appended. |
+| region adjacency features | always | Statistical properties of a feature of interest (FOI) specified. Includes neighborhood statistics and Morans I correlation analysis.  Feature of Interest (FOI) must be specified. Default is "area" |
+
+Features highlighted with a \* features are optional.
+
+#### single cell features
 | Feature | Explanation | Example Value |
 |---------|-------------|---------------|
 |filename | The filename where the cell was found. | filename |
@@ -134,19 +145,42 @@ The following table gives an overview of all available features with an explanat
 | minor_axis_length | Length of the minor axis of the cell. | 69.7897491115534 |
 | eccentricity | Value for the elongation of the cell. Between 0 and 1, where 0 correspond to a perfect cicular cell and 1 for a strongly elongated cell. | 0.791393165841499 |
 | major_to_minor_ratio | Ratio between the major and the minor axis of the cell. | 1.63583794300051 |
-| area | The area of the cell. | 801 |
-| perimeter | The primeter of the cell.| 108.325901807805 |
-| n_neighbors | The absolut number of neighbors of the cell. | 3 |
+| area | The area of the cell. |  |
+| perimeter | The perimeter of the cell.|  |
+
+#### nucleus features
+| Feature | Explanation | Example Value |
+|---------|-------------|---------------|
 | X_nuc | X position of the cell nucleus. | 60.2833957553059 |
 | Y_nuc | Y position of the cell nucleus. | 800.593008739076 |
 | shape_orientation_nuc | Long axis of ellipsoid fit of the nucleus. | 2.69334479735063 |
 | flow_shape_alignment_nuc | | 0.433387154472537 |
 | major_axis_length_nuc | The length of the major axis of the nucleus. | 40.7584929736319 |
 | minor_axis_length_nuc | The length of the minor axis of the nucleus. | 25.0607946411557 |
+| area_nuc | The area of the nucleus. |  |
+| perimeter_nuc | The perimeter of the nucleus.| |
 | eccentricity_nuc | Value for the elongation of the nucleus. Between 0 and 1, where 0 correspond to a perfect cicular nucleus and 1 for a strongly elongated nucleus. | 0.788635749971143 |
 | major_to_minor_ratio_nuc | Ratio between the major and the minor axis of the nucleus. | 1.62638469997663 |
+
+
+#### golgi aparatus
+| Feature | Explanation | Example Value |
+|---------|-------------|---------------|
+| X_golgi | The X coordinate of the center of the golgi aparatus. | 80.6190476190476 |
+| Y_golgi | The Y coordinate of the center of the golgi aparatus. | 803.315476190476 |
+| distance	| Distance from golgi aparatus to nucleus | 20.5170798542881 |
+| vec_X	 | | -20.3356518637417 |
+| vec_Y	 | | -2.72246745140001 |
+| angle_rad	 | | 4.84547422880168 |
+| flow_alignment | | -0.991157221600984 |
+| angle_deg | | 277.625223049743 |
+
+
+#### marker features
+| Feature | Explanation | Example Value |
+|---------|-------------|---------------|
 | mean_expression | Mean expression of the channel with the marker. | |
-| sum_expression | The absolut sum of the expression of the marker. | |
+| sum_expression | The absolute sum of the expression of the marker. | |
 | X_weighted |  | 167.852732954561 |
 | Y_weighted | | 847.783047168862 |
 | maker_vec_norm | | 12.0655420860592 |
@@ -158,14 +192,12 @@ The following table gives an overview of all available features with an explanat
 | sum_expression_nuc | The absolut sum of the nucleus expression. | 22431 |
 | mean_expression_cyt | The mean expression of the cell cytosol. | 8.70475518128183 |
 | sum_expression_cyt | The absolut sum of the cell cytosol expression. | 345248 |
-| X_golgi | The X coordinate of the center of the golgi aparatus. | 80.6190476190476 |
-| Y_golgi | The Y coordinate of the center of the golgi aparatus. | 803.315476190476 |
-| distance	| Distance from golgi aparatus to nucleus | 20.5170798542881 |
-| vec_X	 | | -20.3356518637417 |
-| vec_Y	 | | -2.72246745140001 |
-| angle_rad	 | | 4.84547422880168 |
-| flow_alignment | | -0.991157221600984 |
-| angle_deg | | 277.625223049743 |
+
+#### region adjacency features
+
+| Feature | Explanation | Example Value |
+|---------|-------------|---------------|
+| n_neighbors | The absolut number of neighbors of the cell. | 3 |
 | morans_i | Image correlation analysis. A value close to -1 means the featore of interest is anti correlated, 1 means it is highly correleated | -0.006620607690717 |
 | morans_p_norm | P-norm of the correlation analysis. | 0.477850188756433 |
 | mean_dif_1st_neighbors | Mean difference of the feature of interest to all first neighbors. | 38.6666666666667 |
