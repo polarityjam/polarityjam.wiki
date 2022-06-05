@@ -122,7 +122,7 @@ Beside the features and visualization, Polarityjam always provides a log file ri
 
 The following table gives an overview of all available features with an explanation and an example output (depending on your image an parameter configuration the number of features you get might vary). The features can be structured in several categories:
 
-| Feature | Configuration | Explanation | 
+| Category | Configuration | Explanation | 
 |---------|---------------|------|
 | single cell features | always | The general features extracted from the image. |
 | nucleus features* | nucleus channel given | All features belonging to the nucleus of the cell. |
@@ -130,7 +130,7 @@ The following table gives an overview of all available features with an explanat
 | marker features* <br />   - marker membrane features* <br />   - marker nucleus features* <br />   - marker cytosol features*| expression marker channel given | All features belonging to the expression marker.  If a nucleus channel is given, marker nucleus features and marker cytosol features are automatically appended. |
 | region adjacency features | always | Statistical properties of a feature of interest (FOI) specified. Includes neighborhood statistics and Morans I correlation analysis.  Feature of Interest (FOI) must be specified. Default is "area" |
 
-Features highlighted with a \* features are optional.
+*Features highlighted with a \* are optional.*
 
 #### single cell features
 | Feature | Explanation | Example Value |
