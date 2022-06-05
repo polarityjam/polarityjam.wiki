@@ -120,10 +120,62 @@ Beside the features and visualization, Polarityjam always provides a log file ri
 
 ### Features & Logs
 
-|filename | label | X_cell | Y_cell | shape_orientation | flow_shape_alignment | major_axis_length | minor_axis_length | eccentricity | major_to_minor_ratio | area | perimeter | n_neighbors | X_nuc | Y_nuc | shape_orientation_nuc | flow_shape_alignment_nuc | major_axis_length_nuc | minor_axis_length_nuc | eccentricity_nuc | major_to_minor_ratio_nuc | mean_expression | sum_expression | X_weighted | Y_weighted | maker_vec_norm | marker_polarity_rad | marker_polarity_deg | mean_expression_mem | sum_expression_mem | mean_expression_nuc | sum_expression_nuc | mean_expression_cyt | sum_expression_cyt | morans_i | morans_p_norm | mean_dif_1st_neighbors | median_dif_1st_neighbors | stddev_dif_1st_neighbors | range_dif_1st_neighbors | mean_dif_2nd_neighbors | median_dif_2nd_neighbors | stddev_dif_2nd_neighbors | range_dif_2nd_neighbors|
-|-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation |
+The following table gives an overview of all available features with an explanation(depending on your image an parameter configuration the number of features you get might vary).
 
+| feature | Explanation |
+|---------|-------------|
+|filename | The filename where the cell was found. |
+| label | The cellpose segmentation label of the particular cell. |
+| X_cell | The X coordinate of the center of the cell. |
+| Y_cell | The Y coordinate of the center of the cell. |
+| shape_orientation | Long axis of ellipsoid fit of the cell. |
+| flow_shape_alignment |  |
+| major_axis_length | Length of the major axis of the cell. |
+| minor_axis_length | Length of the minor axis of the cell. |
+| eccentricity | Value for the elongation of the cell. Between 0 and 1, where 0 correspond to a perfect cicular cell and 1 for a strongly elongated cell. |
+| major_to_minor_ratio | Ratio between the major and the minor axis of the cell. |
+| area | The area of the cell. |
+| perimeter | The primeter of the cell.|
+| n_neighbors | The absolut number of neighbors of the cell. |
+| X_nuc | X position of the cell nucleus. |
+| Y_nuc | Y position of the cell nucleus. |
+| shape_orientation_nuc | Long axis of ellipsoid fit of the nucleus. |
+| flow_shape_alignment_nuc | |
+| major_axis_length_nuc | The length of the major axis of the nucleus. |
+| minor_axis_length_nuc | The length of the minor axis of the nucleus. |
+| eccentricity_nuc | Value for the elongation of the nucleus. Between 0 and 1, where 0 correspond to a perfect cicular nucleus and 1 for a strongly elongated nucleus. |
+| major_to_minor_ratio_nuc | Ratio between the major and the minor axis of the nucleus. |
+| mean_expression | Mean expression of the channel with the marker. |
+| sum_expression | The absolut sum of the expression of the marker. |
+| X_weighted |  |
+| Y_weighted | |
+| maker_vec_norm | |
+| marker_polarity_rad |  Intrinsic asymmetry of the cell.|
+| marker_polarity_deg | Intrinsic asymmetry of the cell. |
+| mean_expression_mem | Mean membrane expression. |
+| sum_expression_mem | The absolut sum of the membrane expression. |
+| mean_expression_nuc | The mean expression of the nucleus. |
+| sum_expression_nuc | The absolut sum of the nucleus expression. |
+| mean_expression_cyt | The mean expression of the cell cytosol. |
+| sum_expression_cyt | The absolut sum of the cell cytosol expression. |
+| X_golgi | The X coordinate of the center of the golgi aparatus. |
+| Y_golgi | The Y coordinate of the center of the golgi aparatus. |
+| distance	| |
+| vec_X	 | |
+| vec_Y	 | |
+| angle_rad	 | |
+| flow_alignment | |
+| angle_deg | |
+| morans_i | Image correlation analysis. |
+| morans_p_norm | P-norm of the correlation analysis. |
+| mean_dif_1st_neighbors | Mean difference to all first neighbors. |
+| median_dif_1st_neighbors | Median difference to all first neighbors. |
+| stddev_dif_1st_neighbors | Standard derivation of the difference to all first neighbors.|
+| range_dif_1st_neighbors | Maximal range of difference to all first neighbors. |
+| mean_dif_2nd_neighbors | Mean difference to all second neighbors. |
+| median_dif_2nd_neighbors | Median difference to all second neighbors.|
+| stddev_dif_2nd_neighbors | Standard derivation of the difference to all second neighbors.|
+| range_dif_2nd_neighbors  | Maximal range of difference to all second neighbors. |
 
 
 ### Visualizations & Plots
