@@ -127,7 +127,7 @@ The following table gives an overview of all available features with an explanat
 | single cell features | always | The general features extracted from the image. |
 | nucleus features* | nucleus channel given | All features belonging to the nucleus of the cell. |
 | golgi aparatus features* | golgi channel given | All features belonging to the golgi aparatus. |
-| marker features* <br />   - marker membrane features* <br />   - marker nucleus features* <br />   - marker cytosol features*| expression marker channel given | All features belonging to the expression marker.  If a nucleus channel is given, marker nucleus features and marker cytosol features are automatically appended. |
+| marker features*            <br />    marker membrane features* <br />    marker nucleus features* <br />    marker cytosol features* | expression marker channel given | All features belonging to the expression marker.  If a nucleus channel is given, marker nucleus features and marker cytosol features are automatically appended. |
 | region adjacency features | always | Statistical properties of a feature of interest (FOI) specified. Includes neighborhood statistics and Morans I correlation analysis.  Feature of Interest (FOI) must be specified. Default is "area" |
 
 *Features highlighted with a \* are optional.*
