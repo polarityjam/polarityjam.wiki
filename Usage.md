@@ -114,13 +114,19 @@ Folder structure will also be created in the provided output path. Specify a sho
 
 <a id=fep_out></a>
 ## 1.4 Output
-The feature extraction process provides various outputs, depended on the parameter file given. In general, generated output can be differentiated in the two categories a) features, and b) visualization. In the following all possible outputs will be explained based on the [example data](https://github.com/wgiese/polarityjam/raw/main/polarityjam/polarityjam/test/resources/data.zip) given in the polarityjam repository. 
+The feature extraction process provides various outputs, depended on the parameter file given. In general, generated output can be differentiated in the two categories a) features, and b) visualization.
+Beside the features and visualization, Polarityjam always provides a log file right under your outputpath. The file is always named `run_Y|M|D_H-M-S.log` (e.g. run_20220605_16-25-21.log). In this file you find all output the feature extraction process omits to the commandline. Additionally, in the same folder you find a yml file containing all parameters used for the analysis (also, those you did not specify directly). Suffix of the filename is `_param.yml`. This allows you to fully reproduce your analysis at a later time-point.
+ In the following all outputs will be explained based on the [example data](https://github.com/wgiese/polarityjam/raw/main/polarityjam/polarityjam/test/resources/data.zip) given in the polarityjam repository. 
 
-### Features
+### Features & Logs
+
+|filename | label | X_cell | Y_cell | shape_orientation | flow_shape_alignment | major_axis_length | minor_axis_length | eccentricity | major_to_minor_ratio | area | perimeter | n_neighbors | X_nuc | Y_nuc | shape_orientation_nuc | flow_shape_alignment_nuc | major_axis_length_nuc | minor_axis_length_nuc | eccentricity_nuc | major_to_minor_ratio_nuc | mean_expression | sum_expression | X_weighted | Y_weighted | maker_vec_norm | marker_polarity_rad | marker_polarity_deg | mean_expression_mem | sum_expression_mem | mean_expression_nuc | sum_expression_nuc | mean_expression_cyt | sum_expression_cyt | morans_i | morans_p_norm | mean_dif_1st_neighbors | median_dif_1st_neighbors | stddev_dif_1st_neighbors | range_dif_1st_neighbors | mean_dif_2nd_neighbors | median_dif_2nd_neighbors | stddev_dif_2nd_neighbors | range_dif_2nd_neighbors|
+|-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explantation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation | explanation |
 
 
 
-### Visualizations
+### Visualizations & Plots
 
 
 
