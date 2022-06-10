@@ -225,13 +225,20 @@ Polarityjam optionally plots some of the features mentioned above for all cells.
 
 #### Cellpose Segmentation
 
+Segmentation of input image(s) are done with [cellpose](https://github.com/MouseLand/cellpose). Quality control of the segmentation output is a crucial step for later downstream analysis. For that purpose the feature extraction pipeline creates for every input image a plot showing the given channel configuration and the corresponding segmentation. An example can be seen below. Here, first image (from left to right) is the junction channel, second the nuclei channel, and third the segmentation mask.
+
+
 ![myfile-cellpose-seg](https://user-images.githubusercontent.com/18146565/172060455-3d0e24ce-a069-4428-bd66-de938eddb91f.png)
 
 #### Elongation
 
+This plot shows the elongation of each cell and its corresponding nucleus in an input image. The color ranging from blue to red giving a visual impression of the eccentricity. Coming from mathematics, eccentricity actually is a non-negative real number that uniquely characterizes the shape of a conic section. Since cells are closed and always form an ellipse the value can never be larger than 1. Hence, the eccentricity is a value ranging from 0 (here: blue) to <1 (here: red). 
+
 ![myfile_eccentricity](https://user-images.githubusercontent.com/18146565/172060434-6ee57879-f567-41d8-9490-d7a8c257002d.png)
 
 #### organelle polarity
+
+
 
 ![myfile_nuclei_golgi_vector](https://user-images.githubusercontent.com/18146565/172060494-be07aa05-0ce7-4cd1-839d-ffbbddb2a67d.png)
 
