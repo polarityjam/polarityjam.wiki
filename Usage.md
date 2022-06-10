@@ -250,4 +250,17 @@ Polarityjam optionally plots some of the features mentioned above for all cells.
 
 ![MAX_Flow_IF2_Vecad_Dapi_40X_I2 1 tif_marker_polarity](https://user-images.githubusercontent.com/18146565/172060644-250b3c65-390f-45c3-88d0-ab140a43b82b.png)
 
+# 2. Web app
+
+Make sure you have [anaconda](https://www.anaconda.com/) installed. 
+Clone the repository and then execute the following steps on the commandline:
+
+```commandline
+cd polarityjam
+conda env create -f polarityjam.yml
+conda activate polarityjam
+Rscript app/app.R
+```
+
+Open the browser in the URL given in the output of the R-shiny call. (Usually smth. like `http://127.0.0.1:6660`)
 
