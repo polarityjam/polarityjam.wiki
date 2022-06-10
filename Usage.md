@@ -237,7 +237,7 @@ This plot shows the elongation of each cell and its corresponding nucleus in an 
 ![myfile_eccentricity](https://user-images.githubusercontent.com/18146565/172060434-6ee57879-f567-41d8-9490-d7a8c257002d.png)
 
 #### organelle polarity
-When a golgi channel is present in the input images the organelle polarity plot can be enabled. From the vector forming between the center of the golgi apparatus and the center of the nucleus a polarity angle can be calculated. This angle has the value 0 if nucleus and golgi apparatus both lie on the same horizontal axis and the nuclei is positioned to the left of the golgi apparatus. In the other case, when the nuclei is positioned to the right, the angle becomes 180°. The vector is depicted in white, the nucleus contour in blue and the golgi area in red. Additionally, a color gradient tints the cells based on its organelle polarity angle.
+When a golgi channel is present in the input images the organelle polarity plot can be enabled. From the vector between the position of the center of the golgi apparatus and the position of the center of the nucleus a polarity angle can be calculated. This angle has the value 0 if nucleus and golgi apparatus both lie on the same height of the horizontal axis and the nuclei is positioned to the left of the golgi apparatus. In the other case, when the nuclei is positioned to the right, the angle becomes 180°. The vector is depicted in white, the nucleus contour in blue and the golgi area in red. Additionally, a color gradient transparently tints the cells based on their organelle polarity angle.
 
 
 ![myfile_nuclei_golgi_vector](https://user-images.githubusercontent.com/18146565/172060494-be07aa05-0ce7-4cd1-839d-ffbbddb2a67d.png)
@@ -249,7 +249,7 @@ When a golgi channel is present in the input images the organelle polarity plot 
 
 #### cell shape and nuclei shape orientation
 
-
+The shape and nuclei orientation plot shows the angle that spans between the horizontal axis of the cell to the major axis of the cell, where an angle of 0 means the major axis of the cell is perfectly horizontal. Because a cell has no head and tail the angle can only span from 0° to maximal 180°. For visual aid, a color gradient colors the cell based on the value of its orientation.
 
 ![myfile_shape_orientation](https://user-images.githubusercontent.com/18146565/172060568-535dac0b-1e7f-46fb-993b-3dabcb5a6469.png)
 
