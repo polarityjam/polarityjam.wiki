@@ -281,8 +281,10 @@ Rscript app/app.R
 Open the browser in the URL given in the output of the R-shiny call. (Usually smth. like `http://127.0.0.1:6660`)
 
 ## 2.2. circular statistics
+<a id=app_circular></a>
 
 ## 2.3. linear statistics
+<a id=app_linear></a>
 
 ## 2.4 correlation analysis
-
+<a id=app_correlation></a>
