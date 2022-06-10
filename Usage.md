@@ -232,12 +232,12 @@ Segmentation of input image(s) are done with [cellpose](https://github.com/Mouse
 
 #### Elongation
 
-This plot shows the elongation of each cell and its corresponding nucleus in an input image. The color ranging from blue to red giving a visual impression of the eccentricity. Coming from mathematics, eccentricity actually is a non-negative real number that uniquely characterizes the shape of a conic section. Since cells are closed and always form an ellipse the value can never be larger than 1. Hence, the eccentricity is a value ranging from 0 (here: blue) to <1 (here: red). 
+This plot shows the elongation of each cell and its corresponding nucleus in an input image. The color ranging from blue to red giving a visual impression of the eccentricity. Coming from mathematics, eccentricity actually is a non-negative real number that uniquely characterizes the shape of a conic section. Since cells are closed and always form at most an ellipse the value can never be larger than or equal to 1. Hence, the eccentricity here is a value ranging from 0 (here: blue) to close to 1 (here: red). 
 
 ![myfile_eccentricity](https://user-images.githubusercontent.com/18146565/172060434-6ee57879-f567-41d8-9490-d7a8c257002d.png)
 
 #### organelle polarity
-
+When a golgi channel is present in the input images the organelle polarity plot can be enabled. From the vector forming between the center of the golgi apparatus and the center of the nucleus a polarity angle can be calculated. This angle has the value 0 if nucleus and golgi apparatus both lie on the same horizontal axis and the nuclei is positioned to the left of the golgi apparatus. In the other case, when the nuclei is positioned to the right, the angle becomes 180°. The vector is depicted in white, the nucleus contour in blue and the golgi area in red. Additionally, a color gradient tints the cells based on its organelle polarity angle.
 
 
 ![myfile_nuclei_golgi_vector](https://user-images.githubusercontent.com/18146565/172060494-be07aa05-0ce7-4cd1-839d-ffbbddb2a67d.png)
@@ -248,6 +248,8 @@ This plot shows the elongation of each cell and its corresponding nucleus in an 
 
 
 #### cell shape and nuclei shape orientation
+
+
 
 ![myfile_shape_orientation](https://user-images.githubusercontent.com/18146565/172060568-535dac0b-1e7f-46fb-993b-3dabcb5a6469.png)
 
