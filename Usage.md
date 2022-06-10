@@ -11,7 +11,7 @@
 
 2. [Web app](#app) <br />
 2.1. [Installation](#app_inst)<br />
-2.2. [circular statstics](#app_circular)<br />
+2.2. [circular statistics](#app_circular)<br />
 2.3. [linear statistics](#app_linear)<br />
 2.4. [correlation analysis](#app_correlation)<br />
 
@@ -20,6 +20,7 @@
 
 # 1. Feature Extraction Pipeline
 <a id=fep></a>
+The feature extraction pipeline is the process of extracting all relevant features from all input images. The result will always be a csv file containing for each image its individual cells as rows and their corresponding feature values as columns. Additionally, plots will be created. Depending on the run configuration these visualizations can be used for quality control but might also be suitable for a publication. Look at the [Output](#fep_out) section to get to know more.
 
 ## 1.1. Installation
 <a id=fep_inst></a>
@@ -32,9 +33,11 @@ Execute the following steps to manually install the polarityjam feature extracti
     git clone https://github.com/wgiese/polarityjam # via git or download via browser
     cd polarityjam/polarityjam
     pip install -e polarityjam
-```
-    
-Note: It is strongly recommended to have a working [conda](https://anaconda.com) installation and to operate in an activated environment! 
+``` 
+
+It is strongly recommended to have a working [conda](https://anaconda.com) installation and to operate in an activated environment!
+
+*Note: If you have already installed the web-app we recommend to use the environment created during installation!*
 
 
 <a id=fep_exec></a>
@@ -251,8 +254,21 @@ Polarityjam optionally plots some of the features mentioned above for all cells.
 ![MAX_Flow_IF2_Vecad_Dapi_40X_I2 1 tif_marker_polarity](https://user-images.githubusercontent.com/18146565/172060644-250b3c65-390f-45c3-88d0-ab140a43b82b.png)
 
 # 2. Web app
+<a id=app></a>
 
-Make sure you have [anaconda](https://www.anaconda.com/) installed. 
+The R-shiny web app further analyses the results of the feature extraction process in the browser. There are several statistics available which parameters can be adapted during runtime to immediately observe the change in the corresponding visualization. Thus, Exploring the data and relieving interesting patterns is heavily facilitated.
+To get to know more about the statics jump to [circular statistics](#app_circular) and continue reading or visit the [method](#method) section.
+
+## 2.1. Installation
+<a id=app_inst></a>
+
+### 2.1.1. Automatic installation with [album](https://album.solutions)
+This paragraph will be updated shortly.
+
+### 2.1.2. Manual installation
+
+Make sure you have [anaconda](https://www.anaconda.com/) installed.  
+
 Clone the repository and then execute the following steps on the commandline:
 
 ```commandline
@@ -263,4 +279,10 @@ Rscript app/app.R
 ```
 
 Open the browser in the URL given in the output of the R-shiny call. (Usually smth. like `http://127.0.0.1:6660`)
+
+## 2.2. circular statistics
+
+## 2.3. linear statistics
+
+## 2.4 correlation analysis
 
