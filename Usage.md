@@ -66,11 +66,11 @@ Then run `polarityjam` on the comandline to look at the available run modes.
 There are 3 options to start a feature extraction process `run`, `run_stack`, and `run_key` which are summarized in the
 table below.
 
-|mode  |arguments | description|
-|-------------|-----------|-----------|
-|run| paramfile.yml  <br /> input.tif  <br /> outputpath | Should be used when a single image needs to be processed. |
-|run_stack | paramfile.yml  <br /> inputpath  <br /> outputpath  |Should be used when a set of images in a folder needs to be processed|
-|run_key | paramfile.yml  <br /> inputpath  <br /> inputkey.csv  <br /> outputpath |Should be used when the images that needs to be processed have a complex folder structure with many subfolders that need to be excluded from the analysis|
+| mode      | arguments                                                               | description                                                                                                                                               |
+|-----------|-------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| run       | paramfile.yml  <br /> input.tif  <br /> outputpath                      | Should be used when a single image needs to be processed.                                                                                                 |
+| run_stack | paramfile.yml  <br /> inputpath  <br /> outputpath                      | Should be used when a set of images in a folder needs to be processed                                                                                     |
+| run_key   | paramfile.yml  <br /> inputpath  <br /> inputkey.csv  <br /> outputpath | Should be used when the images that needs to be processed have a complex folder structure with many subfolders that need to be excluded from the analysis |
 
 <a id=fep_arg></a>
 
@@ -214,21 +214,20 @@ several categories:
 
 #### marker features
 
-| Feature             | Explanation                                       | Example Value    |
-|---------------------|---------------------------------------------------|------------------|
-| mean_expression     | Mean expression of the channel with the marker.   |                  |
-| sum_expression      | The absolute sum of the expression of the marker. |                  |
-| X_weighted          |                                                   | 167.852732954561 |
-| Y_weighted          |                                                   | 847.783047168862 |
-| maker_vec_norm      |                                                   | 12.0655420860592 |
-| marker_polarity_rad | Intrinsic asymmetry of the cell.                  | 4.36397241461192 |
-| marker_polarity_deg | Intrinsic asymmetry of the cell.                  | 250.037201268778 |
-| mean_expression_mem | Mean membrane expression.                         | 12.7499251272836 |
-| sum_expression_mem  | The absolut sum of the membrane expression.       | 85144            |
-| mean_expression_nuc | The mean expression of the nucleus.               | 6.21013289036545 |
-| sum_expression_nuc  | The absolut sum of the nucleus expression.        | 22431            |
-| mean_expression_cyt | The mean expression of the cell cytosol.          | 8.70475518128183 |
-| sum_expression_cyt  | The absolut sum of the cell cytosol expression.   | 345248           |
+| Feature                    | Explanation                                       | Example Value    |
+|----------------------------|---------------------------------------------------|------------------|
+| marker_mean_expr           | Mean expression of the channel with the marker.   | 175.049621582031 |
+| marker_sum_expr            | The absolute sum of the expression of the marker. | 1181935.04492188 |
+| marker_centroid_X          | The X coordinate of the center of the marker.     | 167.852732954561 |
+| marker_centroid_Y          | The Y coordinate of the center of the marker.     | 847.783047168862 |
+| marker_polarity_rad        | Intrinsic asymmetry of the cell.                  | 4.36397241461192 |
+| marker_polarity_deg        | Intrinsic asymmetry of the cell.                  | 250.037201268778 |
+| marker_mean_expression_mem | Mean membrane expression.                         | 12.7499251272836 |
+| marker_sum_expression_mem  | The absolut sum of the membrane expression.       | 85144            |
+| marker_mean_expression_nuc | The mean expression of the nucleus.               | 6.21013289036545 |
+| marker_sum_expression_nuc  | The absolut sum of the nucleus expression.        | 22431            |
+| marker_mean_expression_cyt | The mean expression of the cell cytosol.          | 8.70475518128183 |
+| marker_sum_expression_cyt  | The absolut sum of the cell cytosol expression.   | 345248           |
 
 #### neighborhood features
 
