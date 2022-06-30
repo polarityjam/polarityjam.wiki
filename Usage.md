@@ -272,7 +272,7 @@ creates for every input image a plot showing the given channel configuration and
 example can be seen below. Here, first image (from left to right) is the junction channel, second the nuclei channel,
 and third the segmentation mask.
 
-![myfile-cellpose-seg](https://user-images.githubusercontent.com/18146565/172060455-3d0e24ce-a069-4428-bd66-de938eddb91f.png)
+![060721_EGM2_18dyn_02_cellpose_seg](https://user-images.githubusercontent.com/18146565/176629924-c6049265-8224-43e2-bbfa-4fe85a8c26c8.png)
 
 #### Elongation
 
@@ -282,7 +282,7 @@ real number that uniquely characterizes the shape of a conic section. Since cell
 ellipse the value can never be larger than or equal to 1. Hence, the eccentricity here is a value ranging from 0 (here:
 blue) to close to 1 (here: red).
 
-![myfile_eccentricity](https://user-images.githubusercontent.com/18146565/172060434-6ee57879-f567-41d8-9490-d7a8c257002d.png)
+![060721_EGM2_18dyn_02_eccentricity](https://user-images.githubusercontent.com/18146565/176629964-170b7c68-1c8e-4396-8e52-381967084d29.png)
 
 #### organelle polarity
 
@@ -293,11 +293,11 @@ and the nuclei is positioned to the left of the golgi apparatus. In the other ca
 right, the angle becomes 180°. The vector is depicted in white, the nucleus contour in blue and the golgi area in red.
 Additionally, a color gradient transparently tints the cells based on their organelle polarity angle.
 
-![myfile_nuclei_golgi_vector](https://user-images.githubusercontent.com/18146565/172060494-be07aa05-0ce7-4cd1-839d-ffbbddb2a67d.png)
+![060721_EGM2_18dyn_02_nuclei_organelle_vector](https://user-images.githubusercontent.com/18146565/176630086-7d28c1ec-ce72-4d84-a662-531b9d1fea06.png)
 
 #### ratio method
 
-![myfile_ratio_method](https://user-images.githubusercontent.com/18146565/172060523-c139938e-a7d7-44bd-b49e-f27059bfda30.png)
+![060721_EGM2_18dyn_02_ratio_method](https://user-images.githubusercontent.com/18146565/176630142-db4e82ef-974e-407e-9961-3645ff26552f.png)
 
 #### cell shape and nuclei shape orientation
 
@@ -306,7 +306,8 @@ axis of the cell, where an angle of 0 means the major axis of the cell is perfec
 head and tail the angle can only span from 0° to maximal 180°. For visual aid, a color gradient colors the cell based on
 the value of its orientation.
 
-![myfile_shape_orientation](https://user-images.githubusercontent.com/18146565/172060568-535dac0b-1e7f-46fb-993b-3dabcb5a6469.png)
+
+![060721_EGM2_18dyn_02_shape_orientation](https://user-images.githubusercontent.com/18146565/176630233-03e3118f-4849-4f1a-a526-d91f117f29ab.png)
 
 #### Marker expression
 
@@ -316,11 +317,11 @@ second image. This graphical representation highly depends on the parameter "mem
 appropriately. The mean intensity of the nucleus is shown in the third image and is only present if a nucleus channel is
 provided.
 
-![MAX_Flow_IF2_Vecad_Dapi_40X_I2 1 tif_marker_expression](https://user-images.githubusercontent.com/18146565/172060619-fb9492fd-7beb-41d2-acf5-d2b2f4865a9b.png)
+![060721_EGM2_18dyn_02_marker_expression](https://user-images.githubusercontent.com/18146565/176630363-13e47f76-0614-40fa-808a-625344664328.png)
 
 #### Marker polarity
 
-![MAX_Flow_IF2_Vecad_Dapi_40X_I2 1 tif_marker_polarity](https://user-images.githubusercontent.com/18146565/172060644-250b3c65-390f-45c3-88d0-ab140a43b82b.png)
+![060721_EGM2_18dyn_02_marker_polarity](https://user-images.githubusercontent.com/18146565/176630425-17d89495-c2bf-4c3f-9d66-a250cf3ea8e6.png)
 
 # 2. Web app
 
