@@ -93,9 +93,9 @@ The following table lists all options that are available for executing the pipel
 | feature_of_interest       | analysis | area               | Name of the feature for which a neighborhood statistics should be calculated. Any feature can be used here. Look at [the output section](#fep_out) to see all available options .                       |
 | manually_annotated_mask   | analysis | string             | Polarityjam looks for an available segmentation in the input path. This parameter specifies the suffix for manually annotated masks. Usually "_seg.npy" (cellpose default). Leave empty to use default. |
 | membrane_thickness        | analysis | 5                  | Expected membrane thickness.                                                                                                                                                                            |
-| min_cell_size             | analysis | 50                 | Minimal expected cell size in pixel. Threshold for the segmentation.                                                                                                                                    |
-| min_organelle_size        | analysis | 10                 | The minimal diameter of the organelle. Threshold for the segmentation.                                                                                                                                  | 
-| min_nucleus_size          | analysis | 10                 | The minimal diameter of the nucleus size. Threshold for the segmentation.                                                                                                                               |
+| min_cell_size             | analysis | 50                 | Minimal expected cell size in pixel. Threshold value for the analysis. Cells with a smaller value will be excluded from the analysis.                                                                   |
+| min_organelle_size        | analysis | 10                 | The minimal diameter of the organelle. Threshold value for the analysis. Cells with an organelle with a smaller value will be excluded from the analysis.                                               | 
+| min_nucleus_size          | analysis | 10                 | The minimal diameter of the nucleus size. Threshold value for the analysis. Cells with a nucleus with a smaller value will be excluded from the analysis.                                               |
 | use_given_mask            | analysis | true, false        | Indicated whether to use the masks in the input path (if any) or not. Default is true.                                                                                                                  |
 | use_gpu                   | analysis | true, false        | Indicates whether to use the GPU for faster segmentation. Default is false.                                                                                                                             |
 | graphics_output_format    | plot     | png, pdf, svg, tif | The output format of the plot figures. Several can be specified. Default is png and pdf.                                                                                                                |
@@ -103,12 +103,13 @@ The following table lists all options that are available for executing the pipel
 | dpi                       | plot     | integer            | Resolution of the plots. Specifies the dots per inch. Default is 300.                                                                                                                                   |
 | graphics_height           | plot     | integer            | The width of the output plot figures. Default 5.                                                                                                                                                        |
 | outline_width             | plot     | integer            | Outline width of a cell. Default 2.                                                                                                                                                                     |
-| plot_alignment            | plot     | true, false        | Indicates whether to plot the alignment.                                                                                                                                                                |
-| plot_marker               | plot     | true, false        | Indicates whether to plot the marker.                                                                                                                                                                   |
-| plot_organelle_polarity   | plot     | true, false        | Indicates whether to plot the organelle polarity.                                                                                                                                                       |
-| plot_ratio_method         | plot     | true, false        | Indicates whether to plot the ratio.                                                                                                                                                                    |
-| plot_cyclic_orientation   | plot     | true, false        | Indicates whether to plot the cyclic orientation.                                                                                                                                                       |
-| show_polarity_angles      | plot     | true, false        | Indicates whether to additionally plot the polarity angles.                                                                                                                                             |
+| plot_alignment            | plot     | true, false        | Indicates whether to perform the alignment plot.                                                                                                                                                        |
+| plot_marker               | plot     | true, false        | Indicates whether to perform the marker polarity plot.                                                                                                                                                  |
+| plot_organelle_polarity   | plot     | true, false        | Indicates whether to perform the organelle polarity plot.                                                                                                                                               |
+| plot_junctions            | plot     | true, false        | Indicates whether to perform the junction polarity plot.                                                                                                                                                |
+| show_polarity_angles      | plot     | true, false        | Indicates whether to additionally add the polarity angles to the polarity plots.                                                                                                                        |
+| plot_ratio_method         | plot     | true, false        | Indicates whether to perform the ratio plot.                                                                                                                                                            |
+| plot_cyclic_orientation   | plot     | true, false        | Indicates whether to perform the cyclic orientation plot.                                                                                                                                               |
 | store_segmentation        | output   | true, false        | If true, stores the cellpose segmentation masks in the input path (CAUTION: not in the output path!).                                                                                                   |
 
 An example parameter file can be
@@ -309,6 +310,8 @@ Additionally, a color gradient transparently tints the cells based on their orga
 
 #### ratio method
 
+TBA
+
 ![060721_EGM2_18dyn_02_ratio_method](https://user-images.githubusercontent.com/18146565/176630142-db4e82ef-974e-407e-9961-3645ff26552f.png)
 
 #### cell shape and nuclei shape orientation
@@ -332,7 +335,19 @@ provided.
 
 #### Marker polarity
 
+The marker polarity shows the polarity for each cell for the marker expression. The angle between the center of the cell
+(green dot) and the weighted center of the marker channel of the cell (red dot) span a vector that is shown as a white
+arrow. Again, this angle has a value of 0 if the weighted marker center is positioned on the same horizontal height
+and to the right of the center of the cell. The value takes 180 if the weighted marker center is position to the left,
+but still on the same horizontal axis.
+
 ![060721_EGM2_18dyn_02_marker_polarity](https://user-images.githubusercontent.com/18146565/176630425-17d89495-c2bf-4c3f-9d66-a250cf3ea8e6.png)
+
+#### Junction polarity
+
+The same analysis as has been done for the marker polarity with the marker channel can be done with the junction
+channel. Again, the angle between center of the cell and weighted center of
+the junction channel can be calculated. The result can be visualized in the same way as is shown in the image below.
 
 # 2. Web app
 

@@ -2,14 +2,18 @@
 
 [**HOME**](Home) » [**Contribute**](contribute)
 
-### You know features that are missing?
-### You found a bug?
-### You have a great idea for a visualization?
+You ...
+- know features that are missing?
+- found a bug?
+- have a great idea for a visualization?
+- want to build on the code?
+- have a complaint?
+- want to really express how awesome the project is?
+
+Regardless what it is - contact us!
 
 
-### Whatever it is - contact us!
-
-### How can i become a contributor?
+# How can I become a contributor?
 
 Option A - You are experienced in python programming or R programming:
 Fork the project, implement your idea and make a Pull request. Together we can solve remaining issues (if any) and you become part of the project!
