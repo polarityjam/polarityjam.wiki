@@ -349,6 +349,8 @@ The same analysis as has been done for the marker polarity with the marker chann
 channel. Again, the angle between center of the cell and weighted center of
 the junction channel can be calculated. The result can be visualized in the same way as is shown in the image below.
 
+![060721_EGM2_18dyn_02_junction_polarity](https://user-images.githubusercontent.com/18146565/177781510-921f9c80-a506-4b1e-a434-bc05e3b07cad.png)
+
 # 2. Web app
 
 <a id=app></a>
