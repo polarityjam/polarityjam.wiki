@@ -163,14 +163,15 @@ several categories:
 |--------------------------------------------------------------------------------------------------------------------------------|---------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | single cell features                                                                                                           | always                          | The general features extracted from the image.                                                                                                                     |
 | nucleus features*                                                                                                              | nucleus channel given           | All features belonging to the nucleus of the cell.                                                                                                                 |
-| organelle features*                                                                                                            | golgi channel given             | All features belonging to the organelle.                                                                                                                           |
+| organelle features*                                                                                                            | organelle channel given         | All features belonging to the organelle of a cell.                                                                                                                 |
+| junction features*                                                                                                             | junction channel given          | All features belonging to the junctions of a cell                                                                                                                  |
 | marker features* <ul><li>marker membrane features*</li><li>marker nucleus features*</li><li>marker cytosol features*</li></ul> | expression marker channel given | All features belonging to the expression marker. If a nucleus channel is given, marker nucleus features and marker cytosol features are automatically appended.    |
 | neighborhood features                                                                                                          | always                          | Statistical properties of a feature of interest (FOI) specified. Includes neighborhood statistics. Feature of Interest (FOI) must be specified. Default is "area". |
 | group features                                                                                                                 | always                          | Group properties. Image wise. Includes Morans I correlation analysis. Feature of interest (FOI) must be specified.                                                 |
 
 *Features highlighted with a \* are optional.*
 
-#### single cell features
+#### Single cell features
 
 | Featue                   | Explanation                                                                                                                               | Example Value |
 |---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|---------------|
@@ -186,7 +187,7 @@ several categories:
 | cell_area                 | The area of the cell.                                                                                                                     | 6752          |
 | cell_perimeter            | The perimeter of the cell.                                                                                                                | 362.450       |
 
-#### nucleus features
+#### Nucleus features
 
 | Feature                          | Explanation                                                                                                                                       | Example Value |
 |----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
@@ -202,7 +203,7 @@ several categories:
 | nuc_eccentricity                 | Value for the elongation of the nucleus. Between 0 and 1, where 0 correspond to a perfect cicular nucleus and 1 for a strongly elongated nucleus. | 0.789         |
 | nuc_major_to_minor_ratio         | Ratio between the major and the minor axis of the nucleus.                                                                                        | 1.626         |
 
-#### organelle features
+#### Organelle features
 
 | Feature                   | Explanation                                            | Example Value |
 |---------------------------|--------------------------------------------------------|---------------|
@@ -212,7 +213,7 @@ several categories:
 | organelle_orientation_rad | The orientation in rad of the organelle to the nucleus | 2.74          |
 | organelle_orientation_deg | The orientation in deg of the organelle to the nucleus | 157.18        |
 
-#### marker features
+#### Marker features
 
 | Feature                    | Explanation                                              | Example Value |
 |----------------------------|----------------------------------------------------------|---------------|
@@ -229,7 +230,7 @@ several categories:
 | marker_mean_expression_cyt | The mean expression of the cell cytosol.                 | 8.704         |
 | marker_sum_expression_cyt  | The absolut sum of the cell cytosol expression.          | 345248        |
 
-#### junction features
+#### Junction features
 
 | Feature                               | Explanation                                                   | Example Value |
 |---------------------------------------|---------------------------------------------------------------|---------------|
@@ -243,7 +244,7 @@ several categories:
 | junction_intensity_per_interface_area | tba                                                           | 336.057       |
 | junction_cluster_density              | ratio of junction protein intensity and junction protein area | 552.643       |
 
-#### neighborhood features
+#### Neighborhood features
 
 | Feature                  | Explanation                                                                               | Example Value |
 |--------------------------|-------------------------------------------------------------------------------------------|---------------|
@@ -257,7 +258,7 @@ several categories:
 | neighbors_stddev_dif_2nd | Standard derivation of the difference of the feature of interest to all second neighbors. | 275.656       |
 | neighbors_range_dif_2nd  | Maximal range of difference of the feature of interest to all second neighbors.           | 670           |
 
-### group features
+### Group features
 
 | Feature        | Explanation                          | Example Value |
 |----------------|--------------------------------------|---------------|
@@ -297,7 +298,7 @@ blue) to close to 1 (here: red).
 
 ![060721_EGM2_18dyn_02_eccentricity](https://user-images.githubusercontent.com/18146565/176629964-170b7c68-1c8e-4396-8e52-381967084d29.png)
 
-#### organelle polarity
+#### Organelle polarity
 
 If a golgi channel is present in the input images the organelle polarity plot can be enabled. From the vector between
 the position of the center of the golgi apparatus and the position of the center of the nucleus a polarity angle can be
@@ -308,13 +309,13 @@ Additionally, a color gradient transparently tints the cells based on their orga
 
 ![060721_EGM2_18dyn_02_nuclei_organelle_vector](https://user-images.githubusercontent.com/18146565/176630086-7d28c1ec-ce72-4d84-a662-531b9d1fea06.png)
 
-#### ratio method
+#### Ratio method
 
 TBA
 
 ![060721_EGM2_18dyn_02_ratio_method](https://user-images.githubusercontent.com/18146565/176630142-db4e82ef-974e-407e-9961-3645ff26552f.png)
 
-#### cell shape and nuclei shape orientation
+#### Cell shape and nuclei shape orientation
 
 The shape and nuclei orientation plot shows the angle that spans between the horizontal axis of the cell to the major
 axis of the cell, where an angle of 0 means the major axis of the cell is perfectly horizontal. Because a cell has no
@@ -346,8 +347,9 @@ but still on the same horizontal axis.
 #### Junction polarity
 
 The same analysis as has been done for the marker polarity with the marker channel can be done with the junction
-channel. Again, the angle between center of the cell and weighted center of
-the junction channel can be calculated. The result can be visualized in the same way as is shown in the image below.
+channel. Again, the angle between center of the cell and the weighted center of
+the junction channel can be calculated. The result can be visualized in the same way as before and is shown in the image
+below.
 
 ![060721_EGM2_18dyn_02_junction_polarity](https://user-images.githubusercontent.com/18146565/177781510-921f9c80-a506-4b1e-a434-bc05e3b07cad.png)
 
