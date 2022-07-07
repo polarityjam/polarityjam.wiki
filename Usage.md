@@ -171,85 +171,97 @@ several categories:
 
 #### single cell features
 
-| Feature                   | Explanation                                                                                                                               | Example Value     |
-|---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
-| filename                  | The filename where the cell was found.                                                                                                    | filename          |
-| label                     | The cellpose segmentation label of the particular cell.                                                                                   | 17                |
-| cell_X                    | The X coordinate of the center of the cell.                                                                                               | 68.4776531492666  |
-| cell_Y                    | The Y coordinate of the center of the cell.                                                                                               | 804.993960310613  |
-| cell_shape_orientation    | Long axis of ellipsoid fit of the cell.                                                                                                   | 2.52514282921127  |
-| cell_major_axis_length    | Length of the major axis of the cell.                                                                                                     | 114.164719629165  |
-| cell_minor_axis_length    | Length of the minor axis of the cell.                                                                                                     | 69.7897491115534  |
-| cell_eccentricity         | Value for the elongation of the cell. Between 0 and 1, where 0 correspond to a perfect circular cell and 1 for a strongly elongated cell. | 0.791393165841499 |
-| cell_major_to_minor_ratio | Ratio between the major and the minor axis of the cell.                                                                                   | 1.63583794300051  |
-| cell_area                 | The area of the cell.                                                                                                                     | 6752              |
-| cell_perimeter            | The perimeter of the cell.                                                                                                                | 362.450793488832  |
+| Featue                   | Explanation                                                                                                                               | Example Value |
+|---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|---------------|
+| filename                  | The filename where the cell was found.                                                                                                    | filename      |
+| label                     | The cellpose segmentation label of the particular cell.                                                                                   | 17            |
+| cell_X                    | The X coordinate of the center of the cell.                                                                                               | 68            |
+| cell_Y                    | The Y coordinate of the center of the cell.                                                                                               | 804           |
+| cell_shape_orientation    | Long axis of ellipsoid fit of the cell.                                                                                                   | 2.525         |
+| cell_major_axis_length    | Length of the major axis of the cell.                                                                                                     | 114.165       |
+| cell_minor_axis_length    | Length of the minor axis of the cell.                                                                                                     | 69.79         |
+| cell_eccentricity         | Value for the elongation of the cell. Between 0 and 1, where 0 correspond to a perfect circular cell and 1 for a strongly elongated cell. | 0.791         |
+| cell_major_to_minor_ratio | Ratio between the major and the minor axis of the cell.                                                                                   | 1.635         |
+| cell_area                 | The area of the cell.                                                                                                                     | 6752          |
+| cell_perimeter            | The perimeter of the cell.                                                                                                                | 362.450       |
 
 #### nucleus features
 
-| Feature                          | Explanation                                                                                                                                       | Example Value     |
-|----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
-| nuc_X                            | X position of the cell nucleus.                                                                                                                   | 60.2833957553059  |
-| nuc_Y                            | Y position of the cell nucleus.                                                                                                                   | 800.593008739076  |
-| nuc_displacement_orientation_rad | The displacement orientation of the nucleus from the center of the cell in rad                                                                    | 5.73803584528401  |
-| nuc_displacement_orientation_deg | The displacement orientation of the nucleus from the center of the cell in deg                                                                    | 328.765236629556  |
-| nuc_shape_orientation            | Long axis of ellipsoid fit of the nucleus.                                                                                                        | 2.69334479735063  |
-| nuc_major_axis_length            | The length of the major axis of the nucleus.                                                                                                      | 40.7584929736319  |
-| nuc_minor_axis_length            | The length of the minor axis of the nucleus.                                                                                                      | 25.0607946411557  |
-| nuc_area                         | The area of the nucleus.                                                                                                                          | 894               |
-| nuc_perimeter_nuc                | The perimeter of the nucleus.                                                                                                                     | 115.840620433566  |
-| nuc_eccentricity                 | Value for the elongation of the nucleus. Between 0 and 1, where 0 correspond to a perfect cicular nucleus and 1 for a strongly elongated nucleus. | 0.788635749971143 |
-| nuc_major_to_minor_ratio         | Ratio between the major and the minor axis of the nucleus.                                                                                        | 1.62638469997663  |
+| Feature                          | Explanation                                                                                                                                       | Example Value |
+|----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
+| nuc_X                            | X position of the cell nucleus.                                                                                                                   | 60            |
+| nuc_Y                            | Y position of the cell nucleus.                                                                                                                   | 800           |
+| nuc_displacement_orientation_rad | The displacement orientation of the nucleus from the center of the cell in rad                                                                    | 5.738         |
+| nuc_displacement_orientation_deg | The displacement orientation of the nucleus from the center of the cell in deg                                                                    | 328.766       |
+| nuc_shape_orientation            | Long axis of ellipsoid fit of the nucleus.                                                                                                        | 2.693         |
+| nuc_major_axis_length            | The length of the major axis of the nucleus.                                                                                                      | 40.76         |
+| nuc_minor_axis_length            | The length of the minor axis of the nucleus.                                                                                                      | 25.06         |
+| nuc_area                         | The area of the nucleus.                                                                                                                          | 894           |
+| nuc_perimeter_nuc                | The perimeter of the nucleus.                                                                                                                     | 115.84        |
+| nuc_eccentricity                 | Value for the elongation of the nucleus. Between 0 and 1, where 0 correspond to a perfect cicular nucleus and 1 for a strongly elongated nucleus. | 0.789         |
+| nuc_major_to_minor_ratio         | Ratio between the major and the minor axis of the nucleus.                                                                                        | 1.626         |
 
 #### organelle features
 
-| Feature                    | Explanation                                            | Example Value    |
-|----------------------------|--------------------------------------------------------|------------------|
-| organelle_X_golgi          | The X coordinate of the center of the cell organelle.  | 80.6190476190476 |
-| organelle_Y_golgi          | The Y coordinate of the center of the cell organelle.  | 803.315476190476 |
-| organelle_distance         | Distance from cell organelle to the nucleus.           | 20.5170798542881 |
-| organelle_orientation_rad  | The orientation in rad of the organelle to the nucleus | 2.74330162262983 |
-| organelle_orientation_deg  | The orientation in deg of the organelle to the nucleus | 157.17960490808  |
-
+| Feature                   | Explanation                                            | Example Value |
+|---------------------------|--------------------------------------------------------|---------------|
+| organelle_X_golgi         | The X coordinate of the center of the cell organelle.  | 80            |
+| organelle_Y_golgi         | The Y coordinate of the center of the cell organelle.  | 803           |
+| organelle_distance        | Distance from cell organelle to the nucleus.           | 20.51         |
+| organelle_orientation_rad | The orientation in rad of the organelle to the nucleus | 2.74          |
+| organelle_orientation_deg | The orientation in deg of the organelle to the nucleus | 157.18        |
 
 #### marker features
 
-| Feature                    | Explanation                                       | Example Value    |
-|----------------------------|---------------------------------------------------|------------------|
-| marker_mean_expr           | Mean expression of the channel with the marker.   | 175.049621582031 |
-| marker_sum_expr            | The absolute sum of the expression of the marker. | 1181935.04492188 |
-| marker_centroid_X          | The X coordinate of the center of the marker.     | 167.852732954561 |
-| marker_centroid_Y          | The Y coordinate of the center of the marker.     | 847.783047168862 |
-| marker_polarity_rad        | Intrinsic asymmetry of the cell.                  | 4.36397241461192 |
-| marker_polarity_deg        | Intrinsic asymmetry of the cell.                  | 250.037201268778 |
-| marker_mean_expression_mem | Mean membrane expression.                         | 12.7499251272836 |
-| marker_sum_expression_mem  | The absolut sum of the membrane expression.       | 85144            |
-| marker_mean_expression_nuc | The mean expression of the nucleus.               | 6.21013289036545 |
-| marker_sum_expression_nuc  | The absolut sum of the nucleus expression.        | 22431            |
-| marker_mean_expression_cyt | The mean expression of the cell cytosol.          | 8.70475518128183 |
-| marker_sum_expression_cyt  | The absolut sum of the cell cytosol expression.   | 345248           |
+| Feature                    | Explanation                                              | Example Value |
+|----------------------------|----------------------------------------------------------|---------------|
+| marker_mean_expr           | Mean expression of the channel with the marker.          | 175           |
+| marker_sum_expr            | The absolute sum of the expression of the marker.        | 1181935       |
+| marker_centroid_X          | The X coordinate of the center of the marker expression. | 167.852       |
+| marker_centroid_Y          | The Y coordinate of the center of the marker expression. | 847.783       |
+| marker_polarity_rad        | Intrinsic asymmetry of the cell.                         | 4.36          |
+| marker_polarity_deg        | Intrinsic asymmetry of the cell.                         | 250.04        |
+| marker_mean_expression_mem | Mean membrane expression.                                | 12.75         |
+| marker_sum_expression_mem  | The absolut sum of the membrane expression.              | 85144         |
+| marker_mean_expression_nuc | The mean expression of the nucleus.                      | 6.210         |
+| marker_sum_expression_nuc  | The absolut sum of the nucleus expression.               | 22431         |
+| marker_mean_expression_cyt | The mean expression of the cell cytosol.                 | 8.704         |
+| marker_sum_expression_cyt  | The absolut sum of the cell cytosol expression.          | 345248        |
+
+#### junction features
+
+| Feature                               | Explanation                                                   | Example Value |
+|---------------------------------------|---------------------------------------------------------------|---------------|
+| junction_centroid_X                   | The X coordinate of the center of the junction expression.    | 54            |
+| junction_centroid_Y                   | The Y coordinate of the center of the junction expression.    | 724           |
+| junction_perimeter                    | The perimeter of the junction area.                           | 722           |
+| junction_protein_area                 | The area with junction protein expression.                    | 1969          |
+| junction_mean_intensity               | The mean junction intensity value.                            | 336           |
+| junction_protein_intensity            | The mean protein intensity by area.                           | 1088154       |
+| junction_interface_occupancy          | The  ratio between junction area and junction protein area.   | 0.608         |
+| junction_intensity_per_interface_area | tba                                                           | 336.057       |
+| junction_cluster_density              | ratio of junction protein intensity and junction protein area | 552.643       |
 
 #### neighborhood features
 
-| Feature                  | Explanation                                                                               | Example Value    |
-|--------------------------|-------------------------------------------------------------------------------------------|------------------|
-| neighbors_cell           | The absolut number of neighbors of the cell.                                              | 3                |
-| neighbors_mean_dif_1st   | Mean difference of the feature of interest to all first neighbors.                        | 38.6666666666667 |
-| neighbors_median_dif_1st | Median difference of the feature of interest to all first neighbors.                      | 40               |
-| neighbors_stddev_dif_1st | Standard derivation of the difference of the feature of interest to all first neighbors.  | 17.9876500843094 |
-| neighbors_range_dif_1st  | Maximal range of difference of the feature of interest to all first neighbors.            | 44               |
-| neighbors_mean_dif_2nd   | Mean difference of the feature of interest to all second neighbors.                       | 263.25           |
-| neighbors_median_dif_2nd | Median difference of the feature of interest to all second neighbors.                     | 206.5            |
-| neighbors_stddev_dif_2nd | Standard derivation of the difference of the feature of interest to all second neighbors. | 275.655922301698 |
-| neighbors_range_dif_2nd  | Maximal range of difference of the feature of interest to all second neighbors.           | 670              |
+| Feature                  | Explanation                                                                               | Example Value |
+|--------------------------|-------------------------------------------------------------------------------------------|---------------|
+| neighbors_cell           | The absolut number of neighbors of the cell.                                              | 3             |
+| neighbors_mean_dif_1st   | Mean difference of the feature of interest to all first neighbors.                        | 38.667        |
+| neighbors_median_dif_1st | Median difference of the feature of interest to all first neighbors.                      | 40            |
+| neighbors_stddev_dif_1st | Standard derivation of the difference of the feature of interest to all first neighbors.  | 17.988        |
+| neighbors_range_dif_1st  | Maximal range of difference of the feature of interest to all first neighbors.            | 44            |
+| neighbors_mean_dif_2nd   | Mean difference of the feature of interest to all second neighbors.                       | 263.25        |
+| neighbors_median_dif_2nd | Median difference of the feature of interest to all second neighbors.                     | 206.5         |
+| neighbors_stddev_dif_2nd | Standard derivation of the difference of the feature of interest to all second neighbors. | 275.656       |
+| neighbors_range_dif_2nd  | Maximal range of difference of the feature of interest to all second neighbors.           | 670           |
 
 ### group features
 
-| Feature        | Explanation                          | Example Value       |
-|----------------|--------------------------------------|---------------------|
-| morans_i       | Statistical correlation analysis     | 0.118300730207111   |
-| morans_p_norm  | P-norm of the correlation analysis.  | 0.0247055174421694  |
-
+| Feature        | Explanation                          | Example Value |
+|----------------|--------------------------------------|---------------|
+| morans_i       | Statistical correlation analysis     | 0.118         |
+| morans_p_norm  | P-norm of the correlation analysis.  | 0.025         |
 
 ### Visualizations & Plots
 
@@ -306,13 +318,12 @@ axis of the cell, where an angle of 0 means the major axis of the cell is perfec
 head and tail the angle can only span from 0° to maximal 180°. For visual aid, a color gradient colors the cell based on
 the value of its orientation.
 
-
 ![060721_EGM2_18dyn_02_shape_orientation](https://user-images.githubusercontent.com/18146565/176630233-03e3118f-4849-4f1a-a526-d91f117f29ab.png)
 
 #### Marker expression
 
 If a channel for the marker expression is given, the intensity of that channel can be visualized in each cell. This is
-shown in the following plot in the first image. Additionally, the mean intensity of the membran is visualized in the
+shown in the following plot in the first image. Additionally, the mean intensity of the junctions are visualized in the
 second image. This graphical representation highly depends on the parameter "membrane thickness" which should be set
 appropriately. The mean intensity of the nucleus is shown in the third image and is only present if a nucleus channel is
 provided.
@@ -359,11 +370,14 @@ Open the browser in the URL given in the output of the R-shiny call. (Usually sm
 ## 2.2. circular statistics
 
 <a id=app_circular></a>
+This paragraph will be updated shortly.
 
 ## 2.3. linear statistics
 
 <a id=app_linear></a>
+This paragraph will be updated shortly.
 
 ## 2.4 correlation analysis
 
 <a id=app_correlation></a>
+This paragraph will be updated shortly.
