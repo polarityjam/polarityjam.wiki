@@ -51,5 +51,5 @@ information. Additionally, the informative logging system supports you with info
 # Polarityjam Browser app
 
 Once the feature extraction process is finished, the information can be statistically analysed to discover structural
-patterns. Easiest way to achieve this is to use the service hosted at [polarityjam.com](https://polarityjam.com) by
+patterns. Easiest way to achieve this is to use the service hosted at [polarityjam.com](www.polarityjam.com) by
 simply uploading the csv from the feature extraction process. Alternatively, the app can also be executed locally. 
