@@ -26,7 +26,7 @@ will be a csv file that can be easily shared and interpreted. In an independent 
 then [statistically analysed in the web-app](#app) and interesting patterns can be reviled. Usually, exploring your data
 takes a high amount of time and domain knowledge. To minimize the amount of time needed to quickly look at complex cell
 patterns and potentially discover interesting collective behavior, visualizing the features can be done interactively in
-an online setting. Simply visit [www.polarityjam.com](www.polarityjam.com) to get a first feeling of what is possible
+an online setting. Simply visit [www.polarityjam.com](http://www.polarityjam.com) to get a first feeling of what is possible
 without the need to execute anything, or simply continue reading.
 
 <a name="pipeline"></a>
