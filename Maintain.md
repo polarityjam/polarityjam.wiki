@@ -1,6 +1,6 @@
 <a name="top" />
 
-[**HOME**](Home) » [**Maintain**](maintain)
+[**HOME**](Home.md) » [**Maintain**](maintain)
 
 
 The page probably does not provide useful information to you unless you are an administrator of the polarityjam suite.
