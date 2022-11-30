@@ -1,0 +1,37 @@
+<a name="top" />
+
+[**HOME**](Home.md) » [**Maintain**](maintain)
+
+
+The page probably does not provide useful information to you unless you are an administrator of the polarityjam suite.
+Nevertheless, you are welcome to browse through.
+
+### MDC deployment
+Polarityjam ist hosted on an MDC intern vritual machine. To make deployment as secure as possible, the repository itself has to be stored behind access controlled walls. MDC provides an intern repository service based on bitbucket. 
+
+To deploy a new version of polarityjam the repository in the bitbucket service has to be updated. Follow these steps to update the repository. 
+Note: You have to have access to a) the MDC git service and b) the polarityjam repository on that service. 
+
+1. clone the repository
+`git clone https://github.com/wgiese/polarityjam.git`
+2. add the MDC git remote
+`git remote add mdc_deployment https://git.mdc-berlin.de/scm/ida/polarityjam.git`
+3. push to the new remote
+`git push mdc_deployment <branch>`
+
+where `<branch>` is the branch you want to push to the remote. Usually `main`.
+
+Note: You need the credentials of the https://git.mdc-berlin.de service and have access to the repository. Do not use your github credentials!
+
+### Integrated Development Environment
+
+If you want to develop features for the feature extraction pipeline i recommend you to use an IDE for that.
+The following steps might help you:
+- Install PyCharm (best IDE i have seen)
+- Clone polarityjam repository
+- open new project in PyCharm and open the folder "polarityjam" INSIDE the git repository as project
+- add a conda environment as the project interpreter (file -> settings -> Project -> Project Interpreter)
+- add a configuration (top right corner) to run things within the IDE
+
+Happy developing!
+
