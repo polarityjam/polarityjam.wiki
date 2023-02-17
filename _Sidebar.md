@@ -1,5 +1,3 @@
-[**Home**](Home.md)
+[**Home**](Home)
 
-[Release](Release.md)
-
-[Maintain](Maintain.md) <br />
+[Maintain](Maintain) <br />
