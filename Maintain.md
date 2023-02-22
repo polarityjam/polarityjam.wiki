@@ -51,4 +51,9 @@ perform following steps:
 
 to then upload to pypi:
 - checkout main 
-- run 
+- `rm -rf dist/
+- `python setup.py sdist bdist_wheel`
+- check package by: `pip install dist/polarityjam-X.X.X.tar.gz
+- `polarityjam_test`
+- twine upload `twine upload dist/*`
+
