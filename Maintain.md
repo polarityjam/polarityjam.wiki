@@ -42,6 +42,7 @@ perform following steps:
 - increase version in setup.cfg
 - increase version in src/polarityjam/__init__.py
 - increase version in album_solutions/solution.py
+- check the development status in setup.cfg is what you want it to be!
 - make sure setup.cfg version and __init__.py and solution.py are IDENTICAL!
 - commit the changes to dev branch 
 - open a pull request in the browser
