@@ -44,6 +44,7 @@ perform following steps:
 - increase version in album_solutions/solution.py
 - check the development status in setup.cfg is what you want it to be!
 - make sure setup.cfg version and __init__.py and solution.py are IDENTICAL!
+- build the documentation: see /docs/requirements.txt, then run `make html` 
 - commit the changes to dev branch 
 - open a pull request in the browser
 - tag the current commit: `git tag -a vX.X.X -m "polarityjam version X.X.X"`
