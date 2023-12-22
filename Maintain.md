@@ -35,7 +35,9 @@ The following steps might help you:
 
 Happy developing!
 
-### Manual PyPi Release polarityjam
+# Release polarityjam
+
+## PyPi Release polarityjam
 
 perform following steps:
 
@@ -46,6 +48,7 @@ perform following steps:
 - make sure setup.cfg version and __init__.py and solution.py are IDENTICAL!
 - build the documentation: see /docs/requirements.txt, then run `make html` 
 - commit the changes to dev branch 
+- merge the docs branch into the dev branch to update the documentation
 - open a pull request in the browser
 - tag the current commit: `git tag -a vX.X.X -m "polarityjam version X.X.X"`
 - push the tag: `git push origin --tags`
@@ -60,6 +63,21 @@ to then upload to pypi:
 - `polarityjam_test`
 - twine upload `twine upload dist/*`
 
+## Readthedocs
+Polarityjam' documentation is hosten on readthedocs (https://readthedocs.org/).
+This means readthedocs uses the documentation we have in our repository to render these in the format we chose.
+To make this happen we somhow must connect readthedocs to our documentation in the repository (https://github.com/polarityjam/polarityjam.git). That happened when we imported the git-project to readthedocs via "import project" and authenticated readthedocs to access the git.
+
+Now whenever we change the documentation readthedocs notices and re-renders it and updates the web-page (https://polarityjam.readthedocs.io/en/latest/index.html).
+
+We chose a specific branch for this purpose: "docs"
+
+Hence, whenever you UPDATE this branch - a new documentation will be released automatically on readthedocs. 
+Hence be careful what you push here it goes live immediately - maybe check your documentation on a specific branch first and then merge into the docs branch!
+
+Make sure when you release polarityjam that you dont forget to include the changes in docs to the dev branch (and then via MR to the main branch)!
+
+
 ### alter readthedocs integration
-- make sure your account for readthedocs (https://readthedocs.org/accounts/login/?next=/dashboard/) is connected to the polarityjam repository (e.g. you are listed as maintainer)
+- make sure your account for readthedocs (https://readthedocs.org/accounts/login/?next=/dashboard/) is connected to the polarityjam repository (e.g. you are listed as maintainer for the project)
 - under project settings you can alter the project settings -> for example you can change the branch from which the documentation is build!
