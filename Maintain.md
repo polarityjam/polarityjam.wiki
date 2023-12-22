@@ -13,7 +13,7 @@ To deploy a new version of polarityjam the repository in the bitbucket service h
 Note: You have to have access to a) the MDC git service and b) the polarityjam repository on that service. 
 
 1. clone the repository
-`git clone https://github.com/wgiese/polarityjam.git`
+`git clone https://github.com/polarityjam/polarityjam.git`
 2. add the MDC git remote
 `git remote add mdc_deployment https://git.mdc-berlin.de/scm/ida/polarityjam.git`
 3. push to the new remote
