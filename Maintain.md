@@ -35,7 +35,7 @@ The following steps might help you:
 
 Happy developing!
 
-## Manual PyPi Release polarityjam
+### Manual PyPi Release polarityjam
 
 perform following steps:
 
@@ -60,3 +60,6 @@ to then upload to pypi:
 - `polarityjam_test`
 - twine upload `twine upload dist/*`
 
+### alter readthedocs integration
+- make sure your account for readthedocs (https://readthedocs.org/accounts/login/?next=/dashboard/) is connected to the polarityjam repository (e.g. you are listed as maintainer)
+- under project settings you can alter the project settings -> for example you can change the branch from which the documentation is build!
