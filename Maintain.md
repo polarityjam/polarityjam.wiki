@@ -46,13 +46,16 @@ perform following steps:
 - increase version in album_solutions/solution.py
 - check the development status in setup.cfg is what you want it to be!
 - make sure setup.cfg version and __init__.py and solution.py are IDENTICAL!
-- build the documentation: see /docs/requirements.txt, then run `make html` 
+- update and build the documentation on docs branch: see /docs/requirements.txt and /docs/README.md, then run `make html` 
 - commit the changes to dev branch 
-- merge the docs branch into the dev branch to update the documentation
+- merge the docs branch into the dev branch to update the documentation on dev
 - open a pull request in the browser
+- wait for the actions to finish
+- via broser merge pull request
+- git pull local main
 - tag the current commit: `git tag -a vX.X.X -m "polarityjam version X.X.X"`
 - push the tag: `git push origin --tags`
-- via broser merge pull request
+
 
 to then upload to pypi:
 - checkout main 
