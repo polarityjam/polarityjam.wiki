@@ -48,7 +48,7 @@ perform following steps:
 - make sure setup.cfg version and __init__.py and solution.py are IDENTICAL!
 - update and build the documentation on docs branch: see /docs/requirements.txt and /docs/README.md, then run `make html` 
 - commit the changes to dev branch 
-- merge the docs branch into the dev branch to update the documentation on dev
+- merge the "doc" branch into the dev branch to update the documentation on dev (not that it matters, but we want to keep things in sync)
 - open a pull request in the browser
 - wait for the actions to finish
 - via broser merge pull request
@@ -73,7 +73,7 @@ To make this happen we somhow must connect readthedocs to our documentation in t
 
 Now whenever we change the documentation readthedocs notices and re-renders it and updates the web-page (https://polarityjam.readthedocs.io/en/latest/index.html).
 
-We chose a specific branch for this purpose: "docs"
+We chose a specific branch for this purpose: "doc"
 
 Hence, whenever you UPDATE this branch - a new documentation will be released automatically on readthedocs. 
 Hence be careful what you push here it goes live immediately - maybe check your documentation on a specific branch first and then merge into the docs branch!
