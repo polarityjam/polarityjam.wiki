@@ -3,17 +3,17 @@
 [**HOME**](Home.md) » [**Maintain**](maintain)
 
 
-The page probably does not provide useful information to you unless you are an administrator of the polarityjam suite.
+The page probably does not provide useful information to you unless you are an administrator of the PolarityJaM suite.
 Nevertheless, you are welcome to browse through.
 
-### MDC deployment
-Polarityjam ist hosted on an MDC intern vritual machine. To make deployment as secure as possible, the repository itself has to be stored behind access controlled walls. MDC provides an intern repository service based on bitbucket. 
+### MDC deployment of the PolarityJaM App
+PolarityJaM is hosted on an MDC intern virtual machine. To make deployment as secure as possible, the repository itself has to be stored behind access controlled walls. MDC provides an intern repository service based on Bitbucket. 
 
-To deploy a new version of polarityjam the repository in the bitbucket service has to be updated. Follow these steps to update the repository. 
-Note: You have to have access to a) the MDC git service and b) the polarityjam repository on that service. 
+To deploy a new version of PolarityJaM the repository in the Bitbucket service has to be updated. Follow these steps to update the repository. 
+Note: You have to have access to a) the MDC git service and b) the PolarityJaM repository on that service. 
 
 1. clone the repository
-`git clone https://github.com/polarityjam/polarityjam.git`
+`git clone https://github.com/polarityjam/polarityjam-app.git`
 2. add the MDC git remote
 `git remote add mdc_deployment https://git.mdc-berlin.de/scm/ida/polarityjam.git`
 3. push to the new remote
@@ -21,11 +21,11 @@ Note: You have to have access to a) the MDC git service and b) the polarityjam r
 
 where `<branch>` is the branch you want to push to the remote. Usually `main`.
 
-Note: You need the credentials of the https://git.mdc-berlin.de service and have access to the repository. Do not use your github credentials!
+Note: You need the credentials of the https://git.mdc-berlin.de service and have access to the repository. Do not use your GitHub credentials!
 
 ### Integrated Development Environment
 
-If you want to develop features for the feature extraction pipeline i recommend you to use an IDE for that.
+If you want to develop features for the feature extraction pipeline I recommend you to use an IDE for that.
 The following steps might help you:
 - Install PyCharm (best IDE i have seen)
 - Clone polarityjam repository
@@ -35,9 +35,9 @@ The following steps might help you:
 
 Happy developing!
 
-# Release polarityjam
+# Release of PolarityJaM
 
-## PyPi Release polarityjam
+## PyPi Release for PolarityJaM
 
 perform following steps:
 
@@ -57,7 +57,7 @@ perform following steps:
 - push the tag: `git push origin --tags`
 
 
-to then upload to pypi:
+to then upload to PyPi:
 - checkout main 
 - create new conda environment
 - `rm -rf dist/
@@ -67,9 +67,9 @@ to then upload to pypi:
 - twine upload `twine upload dist/*`
 
 ## Readthedocs
-Polarityjam' documentation is hosten on readthedocs (https://readthedocs.org/).
+The PolarityJaM documentation is hosted on readthedocs (https://readthedocs.org/).
 This means readthedocs uses the documentation we have in our repository to render these in the format we chose.
-To make this happen we somhow must connect readthedocs to our documentation in the repository (https://github.com/polarityjam/polarityjam.git). That happened when we imported the git-project to readthedocs via "import project" and authenticated readthedocs to access the git.
+To make this happen we somehow must connect readthedocs to our documentation in the repository (https://github.com/polarityjam/polarityjam.git). That happened when we imported the git-project to readthedocs via "import project" and authenticated readthedocs to access the git.
 
 Now whenever we change the documentation readthedocs notices and re-renders it and updates the web-page (https://polarityjam.readthedocs.io/en/latest/index.html).
 
@@ -78,9 +78,9 @@ We chose a specific branch for this purpose: "doc"
 Hence, whenever you UPDATE this branch - a new documentation will be released automatically on readthedocs. 
 Hence be careful what you push here it goes live immediately - maybe check your documentation on a specific branch first and then merge into the docs branch!
 
-Make sure when you release polarityjam that you dont forget to include the changes in docs to the dev branch (and then via MR to the main branch)!
+Make sure when you release PolarityJaM that you don't forget to include the changes in docs to the dev branch (and then via MR to the main branch)!
 
 
 ### alter readthedocs integration
-- make sure your account for readthedocs (https://readthedocs.org/accounts/login/?next=/dashboard/) is connected to the polarityjam repository (e.g. you are listed as maintainer for the project)
+- make sure your account for readthedocs (https://readthedocs.org/accounts/login/?next=/dashboard/) is connected to the PolarityJaM repository (e.g. you are listed as maintainer for the project)
 - under project settings you can alter the project settings -> for example you can change the branch from which the documentation is build!
