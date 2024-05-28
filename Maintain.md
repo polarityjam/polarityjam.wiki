@@ -60,7 +60,7 @@ perform following steps:
 to then upload to PyPi:
 - checkout main 
 - create new conda environment
-- `rm -rf dist/
+- `rm -rf dist/`
 - `python setup.py sdist bdist_wheel`
 - check package by: `pip install dist/polarityjam-X.X.X.tar.gz
 - `polarityjam_test`
