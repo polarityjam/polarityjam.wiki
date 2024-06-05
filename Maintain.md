@@ -67,6 +67,27 @@ to then upload to PyPi:
 - check the .pypirc file in the home directory if api keys changed
 - twine upload `twine upload dist/*`
 
+
+
+## PyPi Release for PolarityJaM napari plugin
+- increase version in setup.cfg
+- increase version in src/polarityjam/napari_plugin/__init__.py
+- check the development status in setup.cfg is what you want it to be!
+- make sure setup.cfg version and __init__.py and solution.py are IDENTICAL!
+- commit the changes with `git commit -m "bump version X.X.X" to the main branch
+- tag the current commit: `git tag -a vX.X.X -m "polarityjam-napari-plugin version X.X.X"`
+- push the tag: `git push origin --tags`
+
+to then upload to PyPi:
+- checkout main 
+- git pull
+- create new conda environment
+- `rm -rf dist/`
+- `python setup.py sdist bdist_wheel`
+- check package by: `pip install dist/polarityjam-napari-plugin-X.X.X.tar.gz
+- check the .pypirc file in the home directory to enable correct API key
+- twine upload `twine upload dist/*`
+
 ## Readthedocs
 The PolarityJaM documentation is hosted on readthedocs (https://readthedocs.org/).
 This means readthedocs uses the documentation we have in our repository to render these in the format we chose.
