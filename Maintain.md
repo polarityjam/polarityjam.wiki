@@ -76,6 +76,7 @@ to then upload to PyPi:
 - make sure setup.cfg version and __init__.py and solution.py are IDENTICAL!
 - commit the changes with `git commit -m "bump version X.X.X" to the main branch
 - tag the current commit: `git tag -a vX.X.X -m "polarityjam-napari-plugin version X.X.X"`
+- push the commit: `git push`
 - push the tag: `git push origin --tags`
 
 to then upload to PyPi:
