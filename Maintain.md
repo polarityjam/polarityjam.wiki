@@ -7,21 +7,22 @@ The page probably does not provide useful information to you unless you are an a
 Nevertheless, you are welcome to browse through.
 
 ### MDC deployment of the PolarityJaM App
-PolarityJaM is hosted on an MDC intern virtual machine. To make deployment as secure as possible, the repository itself has to be stored behind access controlled walls. MDC provides an intern repository service based on Bitbucket. 
+PolarityJaM is hosted on an MDC posit server https://application.posit.mdc-berlin.de.
 
-To deploy a new version of PolarityJaM the repository in the Bitbucket service has to be updated. Follow these steps to update the repository. 
-Note: You have to have access to a) the MDC git service and b) the PolarityJaM repository on that service. 
+To deploy a new version of PolarityJaM the posit application has to be updated.
+Note: You need to have access to a) the MDC posit application service and b) the PolarityJaM repository. 
 
 1. clone the repository
 `git clone https://github.com/polarityjam/polarityjam-app.git`
-2. add the MDC git remote
-`git remote add mdc_deployment https://git.mdc-berlin.de/scm/ida/polarityjam.git`
-3. push to the new remote
-`git push mdc_deployment <branch>`
+2. make sure that your R packages are up to date and consistent with the MDC posit server
+3. create a manifest with your current R environment
+`R -e "rsconnect::writeManifest()"`
+4. update application
+`rsconnect deploy manifest manifest.json --server https://application.posit.mdc-berlin.de --api-key <api-key> --title "Polarityjam" --app-id <unique app id>`
 
 where `<branch>` is the branch you want to push to the remote. Usually `main`.
 
-Note: You need the credentials of the https://git.mdc-berlin.de service and have access to the repository. Do not use your GitHub credentials!
+Note: You need the credentials of the https://application.posit.mdc-berlin.de service and have access to the repository.
 
 ### Integrated Development Environment
 
