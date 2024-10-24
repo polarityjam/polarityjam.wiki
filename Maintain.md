@@ -15,7 +15,7 @@ Note: You need to have access to a) the MDC posit application service and b) the
 1. clone the repository
 `git clone https://github.com/polarityjam/polarityjam-app.git`
 2. make sure that your R packages are up to date and consistent with the MDC posit server
-3. create a manifest with your current R environment
+3. change to the 'app' subfolder and create a manifest with your local R environment
 `R -e "rsconnect::writeManifest()"`
 4. update application
 `rsconnect deploy manifest manifest.json --server https://application.posit.mdc-berlin.de --api-key <API key> --title "Polarityjam" --app-id <unique app id>`
