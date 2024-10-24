@@ -9,7 +9,7 @@ Nevertheless, you are welcome to browse through.
 ### MDC deployment of the PolarityJaM App
 PolarityJaM is hosted on an MDC posit server https://application.posit.mdc-berlin.de.
 
-To deploy a new version of PolarityJaM the posit application has to be updated.
+To deploy a new version of Polarity-JaM the posit application has to be updated.
 Note: You need to have access to a) the MDC posit application service and b) the PolarityJaM repository. 
 
 1. clone the repository
@@ -18,7 +18,7 @@ Note: You need to have access to a) the MDC posit application service and b) the
 3. create a manifest with your current R environment
 `R -e "rsconnect::writeManifest()"`
 4. update application
-`rsconnect deploy manifest manifest.json --server https://application.posit.mdc-berlin.de --api-key <api-key> --title "Polarityjam" --app-id <unique app id>`
+`rsconnect deploy manifest manifest.json --server https://application.posit.mdc-berlin.de --api-key <API key> --title "Polarityjam" --app-id <unique app id>`
 
 where `<branch>` is the branch you want to push to the remote. Usually `main`.
 
