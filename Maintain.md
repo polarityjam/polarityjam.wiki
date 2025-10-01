@@ -61,6 +61,8 @@ perform following steps:
 to then upload to PyPi:
 - checkout main 
 - create new conda environment
+- run `pip install --upgrade setuptools build`
+- run `pip install --upgrade wheel`
 - `rm -rf dist/`
 - `python -m build`
 - check package by: `pip install dist/polarityjam-X.X.X.tar.gz`
@@ -84,6 +86,8 @@ to then upload to PyPi:
 - checkout main 
 - git pull
 - create new conda environment
+- run `pip install --upgrade setuptools build`
+- run `pip install --upgrade wheel`
 - `rm -rf dist/`
 - `python -m build`
 - check package by: `pip install dist/polarityjam_napari_plugin-X.X.X.tar.gz`
