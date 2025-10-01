@@ -62,7 +62,7 @@ to then upload to PyPi:
 - checkout main 
 - create new conda environment
 - `rm -rf dist/`
-- `python setup.py sdist bdist_wheel`
+- `python -m build`
 - check package by: `pip install dist/polarityjam-X.X.X.tar.gz`
 - `polarityjam_test`
 - check the .pypirc file in the home directory if api keys changed
@@ -85,7 +85,7 @@ to then upload to PyPi:
 - git pull
 - create new conda environment
 - `rm -rf dist/`
-- `python setup.py sdist bdist_wheel`
+- `python -m build`
 - check package by: `pip install dist/polarityjam_napari_plugin-X.X.X.tar.gz`
 - check the .pypirc file in the home directory to enable correct API key
 - twine upload `twine upload dist/*`
