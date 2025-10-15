@@ -47,6 +47,7 @@ perform following steps:
 - increase version in album_solutions/solution.py
 - check the development status in pyproject.toml is what you want it to be!
 - make sure pyproject.toml version and __init__.py and solution.py are IDENTICAL!
+- update the changelog
 - update and build the documentation on docs branch: see /docs/requirements.txt and /docs/README.md, then run `make html` 
 - commit the changes to dev branch 
 - merge the "doc" branch into the dev branch to update the documentation on dev (not that it matters, but we want to keep things in sync)
